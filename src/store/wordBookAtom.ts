@@ -42,9 +42,9 @@ const storage = createSameValueStorage<WordBookPractice>()
 export const wordBookPracticeAtom = atomWithStorage(STORAGE_KEY, storage.getItem(STORAGE_KEY, EMPTY_PRACTICE), storage)
 
 const LIST_INFO = {
-  [WORD_BOOK_ID]: { name: '生词本', description: '收藏的单词', category: '生词本' },
-  [ERROR_BOOK_ID]: { name: '错题本', description: '输错过的单词', category: '错题本' },
-  [DAILY_REVIEW_ID]: { name: '今日复习', description: '今天到期的单词', category: '今日复习' },
+  [WORD_BOOK_ID]: { name: 'Meri Word Book', description: 'Saved kiye hue words', category: 'Meri Word Book' },
+  [ERROR_BOOK_ID]: { name: 'Galtiyon Wali Book', description: 'Jo words galat type hue', category: 'Galtiyon Wali Book' },
+  [DAILY_REVIEW_ID]: { name: 'Aaj Ka Review', description: 'Aaj due hue words', category: 'Aaj Ka Review' },
 }
 
 /** The practiced words as a dictionary, or `undefined` when there are none. */

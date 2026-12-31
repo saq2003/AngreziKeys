@@ -4,7 +4,7 @@ import weChatGroupCode from '@/assets/weChat-group.png'
 import InfoPanel, { InfoPanelCode, InfoPanelLetter } from '@/components/InfoPanel'
 import Tooltip from '@/components/Tooltip'
 import { buttonVariants } from '@/components/ui/button'
-import { COLORED_ICON_BUTTON, TEXT_LINK } from '@/components/ui/styles'
+import { COLORED_ICON_BUTTON } from '@/components/ui/styles'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { infoPanelStateAtom } from '@/store'
 import type { InfoPanelType } from '@/typings'
@@ -112,9 +112,6 @@ const Footer: React.FC = () => {
             onClick={() => navigate('/friend-links', { state: nextPageState })}
           />
         </div>
-        <a className={TEXT_LINK} href="https://beian.miit.gov.cn" target="_blank" rel="noreferrer">
-          鲁ICP备2022030649号
-        </a>
         <span className="select-none">
           Build <span className="select-all">{LATEST_COMMIT_HASH}</span>
         </span>
