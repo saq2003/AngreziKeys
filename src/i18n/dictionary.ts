@@ -9,13 +9,16 @@ const dictionaries: Record<string, DictionaryText | undefined> = english.diction
 const tags: Record<string, string | undefined> = english.tags
 const shelves: Record<string, string | undefined> = english.shelves
 
+/** Hinglish uses the English dictionary names, same as English; only the interface text is Hinglish. */
+const useEnglishNames = () => i18n.language === 'en' || i18n.language === 'hi-Latn'
+
 /**
- * The name that people see on every page. A volume has the name of its set, because 三上 or Array says too little outside of it.
+ * The name that people see on every page. A volume has the name of its set, because a volume label alone says too little outside of it.
  * A dictionary or tag without an English text keeps its original one.
  */
 export function getDictionaryName(dictionary: Pick<Dictionary, 'id' | 'name'>): string {
   const volume = dictionaryVolumes.get(dictionary.id)
-  if (!volume) return (i18n.language === 'en' && dictionaries[dictionary.id]?.name) || dictionary.name
+  if (!volume) return (useEnglishNames() && dictionaries[dictionary.id]?.name) || dictionary.name
   const { set, index } = volume
   const name = `${getShelfText(set.name)} ${getShelfText(set.volumes[index][1])}`
   return set.note && setsWithUsedName.has(set) ? i18n.t('gallery.nameWithNote', { name, note: getShelfText(set.note) }) : name
@@ -32,16 +35,16 @@ export function getDictionaryNameParts(dictionary: Pick<Dictionary, 'id' | 'name
 }
 
 export function getDictionaryDescription(dictionary: Pick<Dictionary, 'id' | 'description'>): string {
-  return (i18n.language === 'en' && dictionaries[dictionary.id]?.description) || dictionary.description
+  return (useEnglishNames() && dictionaries[dictionary.id]?.description) || dictionary.description
 }
 
 export function getTagName(tag: string): string {
-  return (i18n.language === 'en' && tags[tag]) || tag
+  return (useEnglishNames() && tags[tag]) || tag
 }
 
 /** The names around the dictionaries in the gallery. The numbers in them are {n} in the translation. */
 export function getShelfText(text: string): string {
-  if (i18n.language !== 'en') return text
+  if (!useEnglishNames()) return text
   const numbers = text.match(/\d+/g) ?? []
   const translation = shelves[text.replace(/\d+/g, '{n}')]
   return translation?.replace(/\{n\}/g, () => numbers.shift() ?? '') ?? text

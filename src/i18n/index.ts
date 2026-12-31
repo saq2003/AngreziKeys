@@ -1,25 +1,28 @@
 import en from '@/locales/en/translation.json'
 import hiLatn from '@/locales/hi-Latn/translation.json'
-import zh from '@/locales/zh/translation.json'
 import { safeStorage } from '@/utils/safeStorage'
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 
-export type InterfaceLanguage = 'zh' | 'en' | 'hi-Latn'
+export type InterfaceLanguage = 'en' | 'hi-Latn'
 
 const STORAGE_KEY = 'interfaceLanguage'
 
 // Both files must have the same keys, so a missing translation fails the type check.
-const translations: Record<InterfaceLanguage, typeof zh & typeof en> = { zh, en, 'hi-Latn': hiLatn as typeof zh & typeof en }
+const translations: Record<InterfaceLanguage, typeof en> = { en, 'hi-Latn': hiLatn as typeof en }
 
 /**
- * The site is for people who speak Chinese, so it starts in Chinese, whatever the language of the browser is. Many of them run an
- * English system, and a search engine has no Chinese either. English is a choice, and only a choice is saved.
+ * AngreziKeys is for Hinglish speakers preparing for IELTS, so it starts in Hinglish, whatever the language of the browser is.
+ * English is a choice, and only a choice is saved. A saved Chinese ('zh') choice from before maps to Hinglish.
  */
-const getInitialLanguage = (): InterfaceLanguage => { const v = safeStorage.getItem(STORAGE_KEY); return v === 'en' || v === 'zh' || v === 'hi-Latn' ? v : 'hi-Latn' }
+const getInitialLanguage = (): InterfaceLanguage => {
+  const v = safeStorage.getItem(STORAGE_KEY)
+  if (v === 'zh') return 'hi-Latn'
+  return v === 'en' || v === 'hi-Latn' ? v : 'hi-Latn'
+}
 
 function updateDocument(language: string) {
-  document.documentElement.lang = language === 'en' ? 'en' : language === 'hi-Latn' ? 'hi-Latn' : 'zh-Hans'
+  document.documentElement.lang = language === 'en' ? 'en' : 'hi-Latn'
   document.title = i18n.t('app.pageTitle')
 }
 
@@ -27,7 +30,6 @@ i18n.on('languageChanged', updateDocument)
 
 i18n.use(initReactI18next).init({
   resources: {
-    zh: { translation: translations.zh },
     en: { translation: translations.en },
     'hi-Latn': { translation: translations['hi-Latn'] },
   },
@@ -41,7 +43,8 @@ i18n.use(initReactI18next).init({
 // The introduction can change the language, in another tab or while this page waits behind it in the history.
 function followLanguage() {
   const saved = safeStorage.getItem(STORAGE_KEY)
-  if ((saved === 'zh' || saved === 'en' || saved === 'hi-Latn') && saved !== i18n.language) i18n.changeLanguage(saved)
+  const next = saved === 'zh' ? 'hi-Latn' : saved
+  if ((next === 'en' || next === 'hi-Latn') && next !== i18n.language) i18n.changeLanguage(next)
 }
 window.addEventListener('storage', ({ key }) => key === STORAGE_KEY && followLanguage())
 window.addEventListener('pageshow', ({ persisted }) => persisted && followLanguage())
