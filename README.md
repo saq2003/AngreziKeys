@@ -1,10 +1,11 @@
 <p align="center"><img src="./banner.svg" alt="AngreziKeys — IELTS English from zero, type it learn it" width="100%"/></p>
 
 <p align="center">
-  <img src="./logo.svg" width="128" height="128" alt="AngreziKeys logo — teal-green keyboard key with the letter A" />
+  <img src="./logo.svg" width="128" height="128" alt="AngreziKeys logo — premium dark keycap with gradient A" />
 </p>
 
-<h1 align="center">AngreziKeys</h1>
+<h1 align="center">AngreziKeys — IELTS English from Zero</h1>
+<p align="center"><strong>by Shadab Shaikh</strong></p>
 
 <p align="center">
   <strong>Typing karte-karte Angrezi seekho — IELTS words, sahi spelling, tez fingers.</strong><br/>
@@ -143,7 +144,7 @@ See the `LICENSE` file in the repository for the full text.*
 
 ## IELTS from zero / Bilkul shuru se
 Interface English mein hai; meanings aur instructions Hindi/Hinglish support ke saath.
-Dictionary: **15,575 IELTS words** — Hindi + Hinglish + simple English meaning, pronunciation, example.
+Dictionary: **19,700 IELTS words** — Hindi + Hinglish + simple English meaning, pronunciation, example.
 Course: [IELTS from Zero](docs/angrezikeys/IELTS-FROM-ZERO.md) — Pre-A1 se C1, roz 2 ghante ka plan.
 Release notes: [docs/angrezikeys/RELEASE-NOTES.md](docs/angrezikeys/RELEASE-NOTES.md)
 
