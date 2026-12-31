@@ -1,30 +1,45 @@
-# 每章的短文
+# Chapter texts
 
-打完一章单词以后，成绩页可以接着打一篇用到这些词的短文。短文和中文都由 AI 生成，页面上会标出来。
+Ek chapter ke words type karne ke baad results page par unhi words se bana ek
+short text type kar sakte ho. AngreziKeys me iska main use IELTS words ko
+sentence context me practice karna hai. Texts aur unke translations AI-generated
+hain aur page par labelled hain.
 
-- 每个文件是一组短文，文件名是当初为哪本词典写的，用词典的 id。所有英语词典共用全部短文。
-- 构建时，`scripts/chapterTexts.js` 给每本词典的每一章找一篇：一章至少一半的词在短文里原样出现，而且词典的释义和短文里的意思对得上。有几篇都合适时，用到的词最多的优先。
-- 词典换了顺序、加词或改释义以后不用改这里，构建时会重新找。`yarn check:dicts` 会检查每篇短文在这本词典里是不是都还配得上。
-- 浏览器只下载正在练的词典的清单（有短文的章节）和打开的那一篇。
+- Har file short texts ka ek set hai; file name us dictionary ka `id` hai jiske
+  liye woh pehle likha gaya tha. Saari English dictionaries saare texts share
+  karti hain.
+- Build time par `scripts/chapterTexts.js` har dictionary ke har chapter ke
+  liye ek text dhoondhta hai: chapter ke kam se kam aadhe words text me exact
+  form me hon, aur dictionary meaning text wale meaning se match kare. Kai
+  texts match hon to sabse zyada words use karne wala chuna jaata hai.
+- Dictionary ka order badle, words add hon ya meaning badle to yahan kuch
+  badalne ki zarurat nahi; build dobara match karta hai. `yarn check:dicts`
+  check karta hai ki har text apni dictionary me ab bhi match karta hai.
+- Browser sirf current dictionary ki list (kin chapters me text hai) aur khula
+  hua ek text download karta hai.
 
-| 字段    | 含义                                                                    |
-| ------- | ----------------------------------------------------------------------- |
-| `id`    | 练习记录用它找短文，定了就不要改。句子增减或换顺序时要换一个新的 `id`   |
-| `title` | 英文标题，`titleZh` 是中文标题                                          |
-| `words` | 短文里练的词和它在文中的意思。词或词组要和词典里的写法一样，变形不算    |
-| `text`  | 分段的句子，每句有英文 `en` 和中文 `zh`。英文只用键盘上能直接打出的字符 |
+| Field   | Meaning |
+| ------- | ------- |
+| `id`    | Practice records isse text dhoondhte hain; ek baar set ho jaye to mat badlo. Sentences add/remove/reorder karo to naya `id` do |
+| `title` | English title. `titleZh` legacy translated-title field hai; jab tak code/data use rename nahi karta, usme English/Hinglish title rakho |
+| `words` | Text me practice hone wale words aur unka text wala meaning. Word/phrase dictionary wali spelling me ho; changed form count nahi hota |
+| `text`  | Paragraphs me sentences, har sentence `{ "en", "zh" }`. `en` me sirf keyboard se type hone wale characters; `zh` legacy translation field hai, usme English/Hinglish meaning rakho |
 
-短文首先要读得通：每句话都接着上一句，放不进去的词不要硬塞。
+Text pehle padhne me natural hona chahiye: har sentence pichhle se jude. Jo word
+fit na ho, use zabardasti mat ghusao.
 
-## 其他语言的短文
+## Other-language texts
 
-德语、韩语、法语、西班牙语的词常常变形，不能按「原样出现」去找，所以这些短文写明给哪本词典用，每篇管连着的几章，打完最后一章以后提供。
+German, Korean, French aur Spanish words aksar form badalte hain, isliye unke
+texts exact-match se nahi dhoondhe jaate. Woh batate hain ki kis dictionary ke
+liye hain, lagataar kuch chapters cover karte hain, aur last chapter ke baad
+milte hain.
 
-| 字段           | 含义                                                                                 |
-| -------------- | ------------------------------------------------------------------------------------ |
-| `language`     | `de`、`ko`、`fr` 或 `es`。英语短文没有这个字段                                       |
-| `dict`         | 词典的 id                                                                            |
-| `from`、`to`   | 第一个词和最后一个词，写法和词典里一样。短文放在 `to` 所在的那一章                   |
-| `words`        | 用到的词和词典里的释义，名词带冠词。在文中的写法用来加粗、挖空和显示释义             |
-| `forms`        | 文中的写法（小写）和它对应的词。不写时按开头相同去猜，会漏掉 isst（essen），也会猜错 |
-| `text` 的 `en` | 这种语言的句子。引号用直引号                                                         |
+| Field          | Meaning |
+| -------------- | ------- |
+| `language`     | `de`, `ko`, `fr` ya `es`. English texts me yeh field nahi hota |
+| `dict`         | Dictionary ka `id` |
+| `from`, `to`   | Pehla aur last word, dictionary wali spelling me. Text `to` wale chapter me rakha jaata hai |
+| `words`        | Use hue words aur dictionary meaning; nouns article ke saath. Text wali form highlighting, blanking aur meaning dikhane ke kaam aati hai |
+| `forms`        | Text wali form (lowercase) aur uska base word. Na likho to same-prefix guess hota hai, jo kuch forms miss ya galat guess kar sakta hai |
+| `text` ka `en` | Us language ka sentence. Straight quotes use karo |

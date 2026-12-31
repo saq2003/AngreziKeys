@@ -7,7 +7,6 @@
 </h1>
 
 <p align="center">
-  <a href="../README.md">简体中文</a> ·
   <strong>English</strong> ·
   <a href="./README_JP.md">日本語</a>
 </p>

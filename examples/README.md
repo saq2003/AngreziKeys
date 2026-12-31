@@ -1,89 +1,114 @@
-# 例句与搭配提示
+# Examples and collocation tips
 
-- `en.json`：所有英语词典共用的单词例句库，按单词查找。一个单词只写一次。
-- `other-meanings.json`：同一单词在不同词典里释义不同时的按义覆盖库，按 `for` 中的释义汉字匹配，支持并列填写该释义专属的 `c`、`m`、`k` 或 `none`。
-- `phrases.json`：英语短语与搭配例句库（由 AI 生成，对非词根组英语词典生效，仅在单词练习页显示，不进入句子模式；`form` 支持连续变形字符串如 `"putting off"` 或拆分数组如 `["keep", "posted"]`，以便默写完整遮挡；`other` 支持按释义覆盖例句与搭配提示）。
-- `notes.json`：英语/程序员词典的默认搭配（`c`）与分类提示（`m`、`k`），或以 `none` 注明不适合写的原因，全部由 AI 生成。
-- `senses.json`：有几个常用意思的单词，每个意思一句例句。`scripts/examples.js` 的 `sensesPlugin` 按词典生成 `/senses/` 文件，只给「记单词」的卡片用。
-- `forms.json`：英语单词的不规则变化，按单词查找。规则变化不写。逐条和 ECDICT（MIT）、WordNet 核对过。
-- `ja.json`：日语词典共用的例句、搭配与用法提示库（按 `罗马音\tnotation` 做键以区分同音词，支持 `other` 按义覆盖），全部由 AI 生成。
-- `code.json`、`de.json`、`ko.json`、`fr.json`、`es.json`、`ru.json`、`it.json`、`pt.json`、`id.json`、`kk.json`：编程 API/命令（按 `dictId\tname` 做键避免跨语言冲突）、德语、韩语、法语、西班牙语、俄语、意大利语、葡萄牙语、印尼语、哈萨克语词典的例句/用法示例与搭配提示库，除了标有 `krdict` 的韩语例句，都由 AI 生成。同一个词在两本词典里意思不同时，用 `other` 按释义另写一条（和 `ja.json` 一样，`for` 写词典里的完整释义）。意思相同、只是需要一句更简单的例句时也这样写，不写 `c`、`m`、`k` 就沿用外层的搭配和提示。`other` 里再写上 `dict`（词典 id），这一条就只给这本词典用，例如讲家务、新闻、看病的词典各用各的句子。
+AngreziKeys ka focus IELTS hai: examples simple, natural aur exam-useful hon,
+collocations IELTS writing/speaking me kaam aane wali hon.
 
-构建时，`scripts/examples.js` 会为每本词典分别生成精简的例句文件（`build/examples/`）和独立的搭配、提示文件（`build/notes/`）。例句文件仅包含例句本身；搭配和提示的文件只在用到时下载：按住 Tab 看用法、打完一章有没记住的词，或者打开错题本、生词本里的一个词。新增词典不需要另外配置。
+- `en.json`: saari English dictionaries ke shared examples, word se lookup.
+  Ek word sirf ek baar.
+- `other-meanings.json`: word ka meaning alag dictionaries me alag ho to
+  meaning-wise override. `for` me woh meaning text; usi item me us meaning ke
+  `c`, `m`, `k` ya `none` bhi de sakte ho.
+- `phrases.json`: phrase/collocation examples (AI-generated), non-root English
+  dictionaries par, sirf word page par (sentence mode me nahi). `form`
+  continuous (`"putting off"`) ya split array (`["keep", "posted"]`) ho sakta
+  hai taaki dictation me poora phrase blank ho. `other` = meaning-wise override.
+- `notes.json`: English/programmer dictionaries ke default collocations (`c`)
+  aur tips (`m`, `k`), ya `none` + reason. AI-generated.
+- `senses.json`: kai common meanings wale words, har meaning ka ek example.
+  `scripts/examples.js` ka `sensesPlugin` per-dictionary `/senses/` files
+  banata hai, sirf word-card ke liye.
+- `forms.json`: irregular English forms, word se lookup. Regular forms mat
+  likho. ECDICT (MIT) aur WordNet se checked.
+- `ja.json`: Japanese examples/collocations/tips, key `romaji\tnotation`,
+  `other` override ke saath. AI-generated.
+- `code.json`, `de.json`, `ko.json`, `fr.json`, `es.json`, `ru.json`,
+  `it.json`, `pt.json`, `id.json`, `kk.json`: programming API/commands
+  (key `dictId\tname`) aur un languages ke examples/tips. `krdict` marked
+  Korean examples chhod kar sab AI-generated. Meaning alag ho ya simpler
+  sentence chahiye to `other` use karo (`for` = dictionary ka poora meaning);
+  `c`/`m`/`k` na likho to outer tips use honge. `other` me `dict` likho to
+  entry sirf usi dictionary ke liye hogi.
 
-| 字段      | 含义                                                                       |
-| --------- | -------------------------------------------------------------------------- |
-| `en`      | 英文句子。标点只用键盘上能打的，例如 `'` 和 `"`                            |
-| `ja`      | 日文句子（仅日语词典使用）                                                 |
-| `text`    | 非英语或编程示例文本（英语、日语以外的词典使用）                           |
-| `zh`      | 中文翻译或简明中文说明                                                     |
-| `form`    | 单词或短语在句子里的写法（小写）。和词条本身一样时不写                     |
-| `krdict`  | 韩语例句在《韩国语基础词典》里的词条编号 `id`，改动过时加 `"edited": true` |
-| `tatoeba` | 句子的出处。没有这一项的句子由 AI 生成，页面上会标「AI 生成」              |
+Build par `scripts/examples.js` per-dictionary example files
+(`build/examples/`) aur collocation/tip files (`build/notes/`) banata hai.
+Tip file tabhi download hoti hai jab zarurat pade (Tab se usage, chapter ke
+baad bhoole words, mistakes/word-book). Nayi dictionary ko alag config nahi
+chahiye.
 
-## 搭配和提示
+| Field     | Meaning |
+| --------- | ------- |
+| `en`      | English sentence, sirf keyboard-typeable punctuation |
+| `ja`      | Japanese sentence (sirf Japanese dictionaries) |
+| `text`    | Non-English / programming example text |
+| `zh`      | Legacy meaning field; rename hone tak English/Hinglish meaning rakho |
+| `form`    | Sentence wali form (lowercase); entry jaisi ho to mat likho |
+| `krdict`  | Korean source entry `id`; change par `"edited": true` |
+| `tatoeba` | Sentence source; na ho to AI-generated, page par labelled |
 
-| 字段   | 含义                                                                                                  |
-| ------ | ----------------------------------------------------------------------------------------------------- |
-| `c`    | 2 到 3 条搭配，每条是 `[英文, 中文]`（英文 ≤ 25 字符，中文 ≤ 8 字）。第一条最重要，成绩页只显示这一条 |
-| `m`    | 一句简短提示（单点表达，≤ 30 字）                                                                     |
-| `k`    | 提示的类型：`spell` 拼写、`diff` 易混、`split` 拆词、`use` 用法。没有写或拿不准时不显示类型           |
-| `none` | 没有搭配或提示的原因，例如「专有名词」。只给维护的人看，这样能分清「不需要」和「漏了」                |
+## Collocations and tips
 
-## 不规则变化
+| Field  | Meaning |
+| ------ | ------- |
+| `c`    | 2-3 collocations `[English, meaning]`; pehli sabse important, results page sirf wahi dikhata hai |
+| `m`    | Ek short tip |
+| `k`    | Tip type: `spell`, `diff`, `split`, `use`; sure na ho to mat likho |
+| `none` | Tip na hone ka reason (jaise "proper noun"), sirf maintainers ke liye |
 
-`forms.json` 的字段。有两种写法时用 `/` 分开，常用的在前：
+## Irregular forms (`forms.json`)
 
-| 字段 | 含义                        |
-| ---- | --------------------------- |
-| `v`  | 动词的 `[过去式, 过去分词]` |
-| `n`  | 名词的复数                  |
-| `a`  | `[比较级, 最高级]`          |
-| `m`  | 只适用于某个意思时的说明    |
+Do forms hon to `/` se alag karo, common pehle: `v` = verb
+`[past, past participle]`, `n` = noun plural, `a` = `[comparative,
+superlative]`, `m` = note jab form sirf ek meaning par lage. Dictionary me
+woh part of speech na ho to form mat dikhao (`saw` sirf tool ho to `sawed` nahi).
 
-词典的释义里没有这个词性时不要显示，例如 `saw` 只解释成「锯子」时不显示 `sawed`。
+## Common meanings (`senses.json`)
 
-## 常用意思和各自的例句
+Har word 2-3 meanings, sabse common pehle, order mat badlo. Fields: `pos`
+(part of speech), `zh` (legacy meaning field, English/Hinglish meaning), `en`
+(example; na likho to `en.json` wala, source ke saath), `enZh` (legacy
+translation field), `form`. Sentences AI-generated aur ek-ek checked hain;
+naya/change kiya sentence bhi dhyaan se padho. Build sirf dictionary ke
+explain kiye meanings rakhta hai; do se kam bachein, ya dictionary ka example
+`en.json` se alag ho, to word include nahi hota.
 
-`senses.json` 给有几个常用意思的单词按意思各配一句例句。每个单词是一个列表，有两到三项，最常用的意思在最前面，显示时不要改变顺序：
+## Same word, different meaning
 
-| 字段   | 含义                                                        |
-| ------ | ----------------------------------------------------------- |
-| `pos`  | 词性，例如 `n.`                                             |
-| `zh`   | 这个意思的中文                                              |
-| `en`   | 例句。没有写时，用 `en.json` 里这个单词的例句，出处也在那里 |
-| `enZh` | 例句的中文翻译                                              |
-| `form` | 例句里用的变形，规则和 `en.json` 一样                       |
+Ek example ek hi meaning se match karta hai (`turkey` country vs bird). Aise
+meanings `other-meanings.json` me rakho: item me `en` + `zh` hon to un
+meanings ke liye wahi sentence, sirf `for` ho to example mat dikhao. Usi item
+me `c`/`m`/`k` likho to un meanings ke liye sirf wahi tips; `notes.json` wala
+galat ho aur kuch aur na ho to `none`; dono na hon to `notes.json` wala chalega.
 
-这里写出来的句子都是 AI 生成的，逐句检查过。改动或新加时也要逐句读。
+Lookup pehle exact-case, phir lowercase: `John`/`john` aur `WHO`/`who` alag
+hain, isliye names/places/abbreviations ki alag capitalised entry rakho
+(suitable tip na ho to `"none": "proper noun"`). Meaning compare me sirf
+meaning text count hota hai, part of speech/punctuation nahi. Unlisted
+meanings `en.json` + `notes.json` use karte hain. Dictionary ek word kai baar
+list kare aur meanings alag examples se match hon to kuch nahi dikhta.
+Meaning badalne par `for` wala meaning gayab ho to `yarn check:dicts` warn
+karta hai; woh missing names/abbreviations bhi pakadta hai.
 
-构建时按词典生成文件，只留下这本词典解释过的意思，剩下不到两个的单词不放。词典显示的例句不是 `en.json` 里那一句时也不放，避免卡片正面的例句和下面的意思对不上。
+## Sources and licences
 
-## 同一个词在词典里意思不同
+`tatoeba` sentences [Tatoeba](https://tatoeba.org) se,
+[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) par. `id`/
+`author` English sentence ke, `zhId`/`zhAuthor` translation ke; original
+`https://tatoeba.org/sentences/show/<id>` par hai. Edit par `tatoeba` rakho +
+`"edited": true`; poora rewrite karo to `tatoeba` hata do.
 
-一句例句只能对上一个意思。例如 turkey 的例句说的是土耳其，而有的词典只写了「火鸡」。这些释义记在 `other-meanings.json` 里，每个单词是一个列表，每一项的 `for` 写明是哪些释义：
+`krdict` Korean sentences National Institute of Korean Language ke
+[Korean-English Learners' Dictionary](https://krdict.korean.go.kr) se,
+[CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) par;
+entry `https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=<id>`.
+Koi bhi change (spacing/punctuation bhi) par `"edited": true`, rewrite par
+`krdict` hata do. Uski audio use nahi kar sakte.
 
-- 有 `en` 和 `zh`：这些释义用这一句。字段和上面的表格一样。
-- 只有 `for`：没有合适的句子，不显示例句。
+Korean, French, Spanish, Italian, Portuguese, Indonesian aur naye German
+examples me `form` likho: poori sentence wali form, lowercase (Korean me
+particle/ending ke saath; separable verb list me, jaise `["steht", "auf"]`).
+Entry jaisi ho to mat likho; noun ka article count nahi hota. Page isse word
+highlight aur dictation me blank karta hai.
 
-搭配和提示也可以按释义分开：在同一项里写 `c`、`m`、`k`，这些释义就只用这里的内容，不用 `notes.json` 里的。`notes.json` 里的内容对这些释义不合适、又没有别的可写时，写 `none`，就什么都不显示。两样都没写时，仍然用 `notes.json` 里的。
-
-查找搭配和提示时先找大小写完全一样的词，没有才用小写的。大写的人名、地名、缩写不能用小写普通词的内容：John（约翰）和 john（厕所）、WHO（世界卫生组织）和 who（谁）。这类词要在 `notes.json` 里另写一条大写的，没有合适的搭配就写 `"none": "专有名词"`。`yarn check:dicts` 会找出漏掉的人名、地名和缩写，也会找出只翻译了单词、没有翻译整句的小语种例句。
-
-比较释义时只看汉字，词性和标点不影响。没有列出的释义都用 `en.json` 和 `notes.json` 里的内容。一本词典把同一个单词列了几次、意思又对应不同的句子或搭配时，也不显示。
-
-修改词典的释义后，如果 `for` 里的释义已经不存在，`yarn check:dicts` 会提示。
-
-## 来源和许可
-
-有 `tatoeba` 的句子来自 [Tatoeba](https://tatoeba.org)，按 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) 使用。`id`、`author` 是英文句子的编号和作者，`zhId`、`zhAuthor` 是中文翻译的编号和作者，原句在 `https://tatoeba.org/sentences/show/编号`。标有 `edited` 的句子改动过，例如繁体转为简体、修改译文。
-
-修改有出处的句子时，请保留 `tatoeba`，并加上 `"edited": true`。整句重写时，请删除 `tatoeba`。
-
-有 `krdict` 的韩语句子来自韩国国立国语院的[《韩国语基础词典》](https://krdict.korean.go.kr)，按 [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/) 使用，中文由 AI 翻译。词条的网址是 `https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=编号`。改动原句（包括分写和标点）要加 `"edited": true`，整句重写时删除 `krdict`。这份词典的发音文件不能使用。
-
-韩语、法语、西班牙语、意大利语、葡萄牙语、印尼语例句和新写的德语例句都要写 `form`：单词在句子里的整个写法（小写，韩语连同助词和词尾），可分动词写成列表，例如 `["steht", "auf"]`。和词条一样时不写，德语、法语、西班牙语、意大利语、葡萄牙语名词的冠词不算。页面用它突出单词，默写时用它把单词空出来。
-
-所有无 `tatoeba`、`krdict` 标记的例句、短语例句、搭配与提示均由 AI 生成，界面上会明确标注来源。
-
-改完后运行 `yarn check:dicts` 检查。
+Bina `tatoeba`/`krdict` wale examples, phrases, collocations aur tips
+AI-generated hain aur UI me labelled hain. Change ke baad `yarn check:dicts`
+chalao.
