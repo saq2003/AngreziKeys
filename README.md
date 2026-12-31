@@ -1,3 +1,5 @@
+<p align="center"><img src="./banner.svg" alt="AngreziKeys — IELTS English from zero, type it learn it" width="100%"/></p>
+
 <p align="center">
   <img src="./logo.svg" width="128" height="128" alt="AngreziKeys logo — teal-green keyboard key with the letter A" />
 </p>
@@ -138,3 +140,11 @@ See the `LICENSE` file in the repository for the full text.*
 ---
 
 <p align="center"><strong>Roz thoda type karo, roz thodi Angrezi pakki karo. ⌨️</strong></p>
+
+## IELTS from zero / Bilkul shuru se
+Interface English mein hai; meanings aur instructions Hindi/Hinglish support ke saath.
+Dictionary: **15,575 IELTS words** — Hindi + Hinglish + simple English meaning, pronunciation, example.
+Course: [IELTS from Zero](docs/angrezikeys/IELTS-FROM-ZERO.md) — Pre-A1 se C1, roz 2 ghante ka plan.
+Release notes: [docs/angrezikeys/RELEASE-NOTES.md](docs/angrezikeys/RELEASE-NOTES.md)
+
+Keywords: IELTS vocabulary, learn English from zero, Hindi to English, Hinglish, IELTS preparation India, typing practice, spaced repetition.
