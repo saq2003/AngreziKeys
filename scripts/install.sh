@@ -27,7 +27,7 @@ fi
 
 cd .. || exit 1
 echo "开始安装依赖..."
-yarn install --registry=https://registry.npmmirror.com || exit 1
+yarn install --registry=https://registry.npmjs.org || exit 1
 echo "依赖安装完成，启动程序..."
 
 # 在浏览器中打开

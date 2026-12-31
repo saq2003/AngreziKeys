@@ -1,10 +1,9 @@
 {
-  "name": "qwerty-learner",
+  "name": "angrezikeys",
   "version": "0.1.0",
   "private": true,
   "homepage": ".",
   "dependencies": {
-    "@vercel/analytics": "^1.5.0",
     "canvas-confetti": "^1.6.0",
     "class-variance-authority": "^0.7.0",
     "classnames": "^2.3.2",
@@ -19,7 +18,6 @@
     "i18next": "^23.7.6",
     "immer": "^9.0.21",
     "jotai": "^2.0.3",
-    "mixpanel-browser": "^2.45.0",
     "pako": "^2.1.0",
     "radix-ui": "^1.10.1",
     "react": "^18.2.0",
@@ -80,9 +78,7 @@
     "@trivago/prettier-plugin-sort-imports": "^5.2.2",
     "@types/canvas-confetti": "^1.6.0",
     "@types/file-saver": "^2.0.5",
-    "@types/gtag.js": "^0.0.20",
     "@types/howler": "^2.2.3",
-    "@types/mixpanel-browser": "^2.38.1",
     "@types/node": "18.14.6",
     "@types/pako": "^2.0.0",
     "@types/react": "^18.0.28",
@@ -109,5 +105,6 @@
     "typescript-plugin-css-modules": "^5.0.1",
     "unplugin-icons": "^0.16.1",
     "vite": "^4.1.1"
-  }
+  },
+  "description": "AngreziKeys — Hinglish IELTS English learning, scratch to advanced"
 }

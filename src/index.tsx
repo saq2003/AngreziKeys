@@ -40,21 +40,10 @@ import { currentChapterAtom, currentDictIdAtom, isOpenDarkModeAtom } from '@/sto
 import { hasUncheckedPlace } from '@/store/chapterPlaces'
 import { isAtFinishedAtom, leaveFinishedAtom } from '@/store/leaveFinishedAtom'
 import { readStoredValue } from '@/store/readStoredValue'
-import { Analytics } from '@vercel/analytics/react'
 import { getDefaultStore, useAtom } from 'jotai'
-import mixpanel from 'mixpanel-browser'
-import process from 'process'
 import React, { Suspense, useEffect, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
-
-if (process.env.NODE_ENV === 'production') {
-  // for prod
-  mixpanel.init('bdc492847e9340eeebd53cc35f321691')
-} else {
-  // for dev
-  mixpanel.init('5474177127e4767124c123b2d7846e2a', { debug: true })
-}
 
 function Root() {
   const [darkMode, setDarkMode] = useAtom(isOpenDarkModeAtom)
@@ -129,7 +118,6 @@ function Root() {
       <AutoSaveDialog />
       <AutoSaveWatcher />
       <Notice />
-      <Analytics />
     </React.StrictMode>
   )
 }

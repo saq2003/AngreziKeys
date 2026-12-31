@@ -12,9 +12,13 @@ import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import type { MutableRefObject } from 'react'
 import { useCallback, useEffect, useRef } from 'react'
 
+/** A saved index is only usable as a whole number inside the list: `"2" in words` is true, and `"2" + 1` is `"21"`. */
+const isIndexIn = (index: unknown, length: number): index is number =>
+  Number.isInteger(index) && (index as number) >= 0 && (index as number) < length
+
 /** The words in the saved order, or null when the order does not fit them. */
 function toOrder(words: WordWithIndex[], order: number[]): WordWithIndex[] | null {
-  const isValid = new Set(order).size === order.length && order.every((i) => i in words)
+  const isValid = Array.isArray(order) && new Set(order).size === order.length && order.every((i) => isIndexIn(i, words.length))
   return isValid ? order.map((i) => words[i]) : null
 }
 
@@ -34,7 +38,7 @@ type SavedChapter = {
  */
 function toChangedChapter(progress: ChapterProgress, chapterWords: WordWithIndex[], words: WordWithIndex[]): SavedChapter | null {
   const { dictId, order, index, stats } = progress
-  if (!Array.isArray(progress.names)) return null
+  if (!Array.isArray(progress.names) || !Array.isArray(order) || !Number.isInteger(index)) return null
   const names = progress.names.map((name) => getCurrentName(dictId, name))
   const wordOf = new Map(chapterWords.map((word) => [word.name, word]))
   // The places in the saved order whose words are still there.
@@ -51,7 +55,7 @@ function toChangedChapter(progress: ChapterProgress, chapterWords: WordWithIndex
   const newIndex = Math.min(kept.filter(({ place }) => place < index).length, newWords.length - 1)
   if (newIndex <= 0) return null
 
-  const logs = stats?.userInputLogs.length === order.length ? stats.userInputLogs : undefined
+  const logs = Array.isArray(stats?.userInputLogs) && stats.userInputLogs.length === order.length ? stats.userInputLogs : undefined
   return {
     words: newWords,
     index: newIndex,
@@ -183,7 +187,7 @@ export function useChapterProgress(
       // As a chapter does. Its last word alone would be saved as another chapter.
       if (isFinished) return null
       const reviewWords = order?.length === chapterWords.length ? toOrder(chapterWords, order) : chapterWords
-      return index > 0 && reviewWords && index in reviewWords ? { words: reviewWords, index } : null
+      return reviewWords && isIndexIn(index, reviewWords.length) && index > 0 ? { words: reviewWords, index } : null
     }
 
     // Read localStorage: the words are set up before the atom has loaded it, and another tab may have saved since.
@@ -199,7 +203,8 @@ export function useChapterProgress(
       if (!isSame) return toChangedChapter(progress, chapterWords, words)
     }
     const savedWords = (progress.chapterLength ?? order.length) === chapterWords.length ? toOrder(chapterWords, order) : null
-    if (!savedWords || !(index in savedWords)) return null
-    return { words: savedWords, index, stats: stats?.userInputLogs.length === order.length ? stats : undefined }
+    if (!savedWords || !isIndexIn(index, savedWords.length)) return null
+    const hasStats = Array.isArray(stats?.userInputLogs) && stats.userInputLogs.length === order.length
+    return { words: savedWords, index, stats: hasStats ? stats : undefined }
   }, [isReviewMode, reviewRecord, dictId, chapter, words, chapterWords])
 }

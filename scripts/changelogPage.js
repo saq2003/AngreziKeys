@@ -255,8 +255,6 @@ ${about?.people?.length ? `<section class="month people"><h3>${texts.people}</h3
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="format-detection" content="telephone=no" />
 <link rel="icon" href="${up}favicon.ico" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
 <script>${DARK_MODE}</script>
 <script type="application/ld+json">${JSON.stringify(data)}</script>
 <style>${read('page.css').replaceAll('url(', `url(${up}changelog/`)}</style>

@@ -11,6 +11,7 @@ import { useTranslation } from 'react-i18next'
 const languages: { value: InterfaceLanguage; name: string; lang: string }[] = [
   { value: 'zh', name: '中文', lang: 'zh' },
   { value: 'en', name: 'English', lang: 'en' },
+  { value: 'hi-Latn', name: 'Hinglish', lang: 'hi-Latn' },
 ]
 
 export default function ViewSetting() {

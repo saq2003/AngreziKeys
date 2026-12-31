@@ -10,6 +10,7 @@ import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import type { IArticleProgress, IArticleText } from '@/utils/db/articles'
 import { readAllProgress, readArticleTexts } from '@/utils/db/articles'
+import { orFallback } from '@/utils/db/word-book'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -30,10 +31,18 @@ export type ArticleListData = {
 export function useArticleListData(): ArticleListData | undefined {
   const { version } = useArticleSaving()
   // Another tab can change them too.
-  const data = useLiveQuery(async () => {
-    const [texts, progress] = await Promise.all([readArticleTexts(), readAllProgress()])
-    return { texts, progress: new Map(progress.map((item) => [item.id, item])) }
-  }, [version])
+  // A blocked database must not blank the page: the library list still shows.
+  const data = useLiveQuery(
+    () =>
+      orFallback(
+        async () => {
+          const [texts, progress] = await Promise.all([readArticleTexts(), readAllProgress()])
+          return { texts, progress: new Map(progress.map((item) => [item.id, item])) }
+        },
+        { texts: [] as IArticleText[], progress: new Map<string, IArticleProgress>() },
+      ),
+    [version],
+  )
 
   // Chosen once for each visit, so that the rows stay where they are.
   const [picks, setPicks] = useState<ArticlePick[]>()

@@ -1,0 +1,2810 @@
+{
+  "meta": {
+    "title": "AngreziKeys IELTS Hindi meanings — sample 200",
+    "sourceWords": "chapter-texts/ielts.json first 200 unique words (179 chapters, 2108 unique words total in reference)",
+    "exampleSource": "example.en = sentence from that word's chapter story in chapter-texts/ielts.json (chapterId given); example.hi = Hinglish samjhaya hua matlab",
+    "fields": "word, pos, hindi.devanagari, hindi.hinglish, example.en, example.hi, chapterId"
+  },
+  "words": [
+    {
+      "word": "hamlet",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "छोटा गाँव",
+        "hinglish": "chhota gaon"
+      },
+      "example": {
+        "en": "In the hamlet of Low Bridge, the stream ran blue on Mondays and red on Thursdays.",
+        "hi": "Is sentence mein 'hamlet' ka matlab hai: chhota gaon."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "pollution",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "प्रदूषण",
+        "hinglish": "pradushan"
+      },
+      "example": {
+        "en": "The dye factory called the pollution harmless and tried to discourage questions.",
+        "hi": "Is sentence mein 'pollution' ka matlab hai: pradushan."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "discourage",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "हतोत्साहित करना",
+        "hinglish": "hatotsahit karna / rokna"
+      },
+      "example": {
+        "en": "The dye factory called the pollution harmless and tried to discourage questions.",
+        "hi": "Is sentence mein 'discourage' ka matlab hai: hatotsahit karna / rokna."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "crusade",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "धर्मयुद्ध / मुहिम",
+        "hinglish": "muhim / ladai"
+      },
+      "example": {
+        "en": "Rosalind, a retired nurse, began a crusade with nine neighbours.",
+        "hi": "Is sentence mein 'crusade' ka matlab hai: muhim / ladai."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "opulent",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "शानदार, धनवान",
+        "hinglish": "shaandaar, ameer"
+      },
+      "example": {
+        "en": "In May the factory planned an opulent dinner in the village hall, with the mayor as its guest.",
+        "hi": "Is sentence mein 'opulent' ka matlab hai: shaandaar, ameer."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "hall",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "बड़ा कमरा, सभागार",
+        "hinglish": "bada kamra, sabha-ghar"
+      },
+      "example": {
+        "en": "In May the factory planned an opulent dinner in the village hall, with the mayor as its guest.",
+        "hi": "Is sentence mein 'hall' ka matlab hai: bada kamra, sabha-ghar."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "coincide",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "एक साथ होना",
+        "hinglish": "ek saath hona"
+      },
+      "example": {
+        "en": "The neighbours had a meeting there too, and the two events were going to coincide.",
+        "hi": "Is sentence mein 'coincide' ka matlab hai: ek saath hona."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "cancel",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "रद्द करना",
+        "hinglish": "radd karna"
+      },
+      "example": {
+        "en": "The factory asked them to cancel, and to everyone's surprise, Rosalind agreed at once.",
+        "hi": "Is sentence mein 'cancel' ka matlab hai: radd karna."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "prepare",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "तैयार करना",
+        "hinglish": "taiyaar karna"
+      },
+      "example": {
+        "en": "\"We will even help you prepare the tables,\" she told the manager.",
+        "hi": "Is sentence mein 'prepare' ka matlab hai: taiyaar karna."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "conceal",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "छिपाना",
+        "hinglish": "chhipana"
+      },
+      "example": {
+        "en": "He could not conceal his delight, and he let her oversee the drinks.",
+        "hi": "Is sentence mein 'conceal' ka matlab hai: chhipana."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "oversee",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "देखरेख करना",
+        "hinglish": "dekh-rekh karna"
+      },
+      "example": {
+        "en": "He could not conceal his delight, and he let her oversee the drinks.",
+        "hi": "Is sentence mein 'oversee' ka matlab hai: dekh-rekh karna."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "meanwhile",
+      "pos": "adverb",
+      "hindi": {
+        "devanagari": "इस बीच",
+        "hinglish": "is beech"
+      },
+      "example": {
+        "en": "Meanwhile, her neighbours were filling forty glass jugs at the stream.",
+        "hi": "Is sentence mein 'meanwhile' ka matlab hai: is beech."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "pretend",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "ढोंग करना, बहाना बनाना",
+        "hinglish": "dhong karna, bahana banana"
+      },
+      "example": {
+        "en": "The manager tried to pretend that it was a joke, but the mayor was not laughing.",
+        "hi": "Is sentence mein 'pretend' ka matlab hai: dhong karna, bahana banana."
+      },
+      "chapterId": "low-bridge-water",
+      "chapterTitle": "Low Bridge Water"
+    },
+    {
+      "word": "competent",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "योग्य, सक्षम",
+        "hinglish": "yogya, saksham"
+      },
+      "example": {
+        "en": "Monday. I started on Uncle Ray's farm, and I want him to think I am competent.",
+        "hi": "Is sentence mein 'competent' ka matlab hai: yogya, saksham."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "reserved",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "संकोची, कम बोलने वाला",
+        "hinglish": "sankochi, kam bolne wala"
+      },
+      "example": {
+        "en": "The other helper, Walter, is old, reserved and rather irritable.",
+        "hi": "Is sentence mein 'reserved' ka matlab hai: sankochi, kam bolne wala."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "irritable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "चिड़चिड़ा",
+        "hinglish": "chidchida"
+      },
+      "example": {
+        "en": "The other helper, Walter, is old, reserved and rather irritable.",
+        "hi": "Is sentence mein 'irritable' ka matlab hai: chidchida."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "scratch",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "खरोंच",
+        "hinglish": "kharoch"
+      },
+      "example": {
+        "en": "Tuesday. I got a long scratch on my arm while I was picking berries.",
+        "hi": "Is sentence mein 'scratch' ka matlab hai: kharoch."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "compassionate",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "दयालु",
+        "hinglish": "dayalu"
+      },
+      "example": {
+        "en": "Walter was surprisingly compassionate: he washed it and tied a clean cloth around it.",
+        "hi": "Is sentence mein 'compassionate' ka matlab hai: dayalu."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "object",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "आपत्ति करना",
+        "hinglish": "aapatti karna"
+      },
+      "example": {
+        "en": "At lunch I asked him to play chess, just to make him talk, and he did not object.",
+        "hi": "Is sentence mein 'object' ka matlab hai: aapatti karna."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "require",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "आवश्यक होना, चाहिए",
+        "hinglish": "zaroori hona, chahiye"
+      },
+      "example": {
+        "en": "\"Do you require a lesson?\" he asked, and then he beat me in eight moves.",
+        "hi": "Is sentence mein 'require' ka matlab hai: zaroori hona, chahiye."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "concede",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "मान लेना, स्वीकार करना",
+        "hinglish": "maan lena, sweekar karna"
+      },
+      "example": {
+        "en": "I had to concede that one lesson would not suffice.",
+        "hi": "Is sentence mein 'concede' ka matlab hai: maan lena, sweekar karna."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "suffice",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "काफी होना",
+        "hinglish": "kaafi hona"
+      },
+      "example": {
+        "en": "I had to concede that one lesson would not suffice.",
+        "hi": "Is sentence mein 'suffice' ka matlab hai: kaafi hona."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "cooperative",
+      "pos": "noun/adjective",
+      "hindi": {
+        "devanagari": "सहकारी समिति / सहयोगी",
+        "hinglish": "sahkari samiti / sahyogi"
+      },
+      "example": {
+        "en": "Friday. We drove the milk to the village cooperative, where old photos hang in the office.",
+        "hi": "Is sentence mein 'cooperative' ka matlab hai: sahkari samiti / sahyogi."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "hang",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "लटकना, टाँगना",
+        "hinglish": "latakna, taangna"
+      },
+      "example": {
+        "en": "Friday. We drove the milk to the village cooperative, where old photos hang in the office.",
+        "hi": "Is sentence mein 'hang' ka matlab hai: latakna, taangna."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "notable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "प्रसिद्ध, उल्लेखनीय",
+        "hinglish": "prasiddh, khaas"
+      },
+      "example": {
+        "en": "One showed a young man with a silver cup, above the words \"Our most notable son.\"",
+        "hi": "Is sentence mein 'notable' ka matlab hai: prasiddh, khaas."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "strategist",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "रणनीतिकार",
+        "hinglish": "ranniti banane wala"
+      },
+      "example": {
+        "en": "\"A great chess strategist,\" the manager told me, and the young man had Walter's ears.",
+        "hi": "Is sentence mein 'strategist' ka matlab hai: ranniti banane wala."
+      },
+      "chapterId": "the-man-who-fed-the-cows",
+      "chapterTitle": "The Man Who Fed the Cows"
+    },
+    {
+      "word": "evaporate",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "वाष्पित होना, उड़ जाना",
+        "hinglish": "bhaap bankar ud jana"
+      },
+      "example": {
+        "en": "A tropical storm begins quietly, with warm sea water that starts to evaporate.",
+        "hi": "Is sentence mein 'evaporate' ka matlab hai: bhaap bankar ud jana."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "spiral",
+      "pos": "noun/adjective",
+      "hindi": {
+        "devanagari": "कुंडली, सर्पिल",
+        "hinglish": "kundli, ghumavdaar"
+      },
+      "example": {
+        "en": "New air rushes in below, and because the Earth turns, it moves in a spiral.",
+        "hi": "Is sentence mein 'spiral' ka matlab hai: kundli, ghumavdaar."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "violent",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "हिंसक",
+        "hinglish": "hinsak"
+      },
+      "example": {
+        "en": "If nothing stops this, the wind grows violent, and people on the coast must confront it.",
+        "hi": "Is sentence mein 'violent' ka matlab hai: hinsak."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "confront",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "सामना करना",
+        "hinglish": "saamna karna"
+      },
+      "example": {
+        "en": "If nothing stops this, the wind grows violent, and people on the coast must confront it.",
+        "hi": "Is sentence mein 'confront' ka matlab hai: saamna karna."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "deploy",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "तैनात करना",
+        "hinglish": "tainaat karna"
+      },
+      "example": {
+        "en": "Cities deploy rescue teams, and families huddle in an inner room or under the staircase.",
+        "hi": "Is sentence mein 'deploy' ka matlab hai: tainaat karna."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "huddle",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "सिमटकर इकट्ठा होना",
+        "hinglish": "simatkar ikattha hona"
+      },
+      "example": {
+        "en": "Cities deploy rescue teams, and families huddle in an inner room or under the staircase.",
+        "hi": "Is sentence mein 'huddle' ka matlab hai: simatkar ikattha hona."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "staircase",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सीढ़ियाँ",
+        "hinglish": "seedhiyan"
+      },
+      "example": {
+        "en": "Cities deploy rescue teams, and families huddle in an inner room or under the staircase.",
+        "hi": "Is sentence mein 'staircase' ka matlab hai: seedhiyan."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "halt",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "रुकना, रोकना",
+        "hinglish": "rukna, rokna"
+      },
+      "example": {
+        "en": "Then something odd may happen: the wind and rain halt, and the sky turns bright.",
+        "hi": "Is sentence mein 'halt' ka matlab hai: rukna, rokna."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "connect",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "जोड़ना",
+        "hinglish": "jodna"
+      },
+      "example": {
+        "en": "People who do not connect this with the storm may go outside to look at their roofs.",
+        "hi": "Is sentence mein 'connect' ka matlab hai: jodna."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "resume",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "फिर से शुरू करना",
+        "hinglish": "phir se shuru karna"
+      },
+      "example": {
+        "en": "Soon the wind will resume, usually from the opposite direction.",
+        "hi": "Is sentence mein 'resume' ka matlab hai: phir se shuru karna."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "resolve",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "हल करना, संकल्प लेना",
+        "hinglish": "hal karna, pakka iraada"
+      },
+      "example": {
+        "en": "So resolve to stay indoors until officials say that it is over.",
+        "hi": "Is sentence mein 'resolve' ka matlab hai: hal karna, pakka iraada."
+      },
+      "chapterId": "the-calm-in-the-middle-of-the-storm",
+      "chapterTitle": "The Calm in the Middle of the Storm"
+    },
+    {
+      "word": "ascend",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "चढ़ना, ऊपर उठना",
+        "hinglish": "chadhna, upar uthna"
+      },
+      "example": {
+        "en": "Dear Grandma, I am writing on the morning bus as it begins to ascend the hills.",
+        "hi": "Is sentence mein 'ascend' ka matlab hai: chadhna, upar uthna."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "scholarship",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "छात्रवृत्ति",
+        "hinglish": "chhatravritti"
+      },
+      "example": {
+        "en": "Now the news: I have won a scholarship, but not to study law, as Father hoped.",
+        "hi": "Is sentence mein 'scholarship' ka matlab hai: chhatravritti."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "pragmatic",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "व्यावहारिक",
+        "hinglish": "vyavaharik, kaam ki soch wala"
+      },
+      "example": {
+        "en": "Father is a pragmatic man, and he says that my plan is pure fantasy.",
+        "hi": "Is sentence mein 'pragmatic' ka matlab hai: vyavaharik, kaam ki soch wala."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "fantasy",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कल्पना, मनगढ़ंत",
+        "hinglish": "kalpana, manghadant"
+      },
+      "example": {
+        "en": "Father is a pragmatic man, and he says that my plan is pure fantasy.",
+        "hi": "Is sentence mein 'fantasy' ka matlab hai: kalpana, manghadant."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "frustrate",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "निराश करना, रोकना",
+        "hinglish": "niraash karna, rokna"
+      },
+      "example": {
+        "en": "I did not want to frustrate him, but I remember your lower field after the rains.",
+        "hi": "Is sentence mein 'frustrate' ka matlab hai: niraash karna, rokna."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "instil",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "मन में बैठाना",
+        "hinglish": "man mein baithana"
+      },
+      "example": {
+        "en": "You managed to instil in me a love of that ground.",
+        "hi": "Is sentence mein 'instil' ka matlab hai: man mein baithana."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "besides",
+      "pos": "adverb/preposition",
+      "hindi": {
+        "devanagari": "इसके अलावा",
+        "hinglish": "iske alawa"
+      },
+      "example": {
+        "en": "Besides, the view from this window is a lesson.",
+        "hi": "Is sentence mein 'besides' ka matlab hai: iske alawa."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "gorgeous",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "बहुत सुंदर",
+        "hinglish": "bahut sundar"
+      },
+      "example": {
+        "en": "We have just passed a gorgeous valley with deep cuts down every slope.",
+        "hi": "Is sentence mein 'gorgeous' ka matlab hai: bahut sundar."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "superstitious",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "अंधविश्वासी",
+        "hinglish": "andhvishwasi"
+      },
+      "example": {
+        "en": "The driver blames evil spirits, but he is superstitious and blames them for flat tyres too.",
+        "hi": "Is sentence mein 'superstitious' ka matlab hai: andhvishwasi."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "check",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "जाँचना",
+        "hinglish": "jaanchna"
+      },
+      "example": {
+        "en": "Please check your old photos and send me one of the lower field, so Father can see the change.",
+        "hi": "Is sentence mein 'check' ka matlab hai: jaanchna."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "implement",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "लागू करना",
+        "hinglish": "laagu karna"
+      },
+      "example": {
+        "en": "I will study erosion, and one day I hope to implement a plan to save soil like yours.",
+        "hi": "Is sentence mein 'implement' ka matlab hai: laagu karna."
+      },
+      "chapterId": "two-pies-on-the-morning-bus",
+      "chapterTitle": "Two Pies on the Morning Bus"
+    },
+    {
+      "word": "pilot",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "विमान चालक / परीक्षण",
+        "hinglish": "jahaz chalane wala / test"
+      },
+      "example": {
+        "en": "Ingrid was a pilot until an infirmity in her knees kept her at home.",
+        "hi": "Is sentence mein 'pilot' ka matlab hai: jahaz chalane wala / test."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "infirmity",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कमज़ोरी, बीमारी",
+        "hinglish": "kamzori, bimari"
+      },
+      "example": {
+        "en": "Ingrid was a pilot until an infirmity in her knees kept her at home.",
+        "hi": "Is sentence mein 'infirmity' ka matlab hai: kamzori, bimari."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "pasture",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "चरागाह",
+        "hinglish": "charagah"
+      },
+      "example": {
+        "en": "From her porch she could see the pasture where Pablo, her neighbour, kept his goats.",
+        "hi": "Is sentence mein 'pasture' ka matlab hai: charagah."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "envisage",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "कल्पना करना, सोचना",
+        "hinglish": "kalpana karna, sochna"
+      },
+      "example": {
+        "en": "He did not envisage any trouble, until she began to phone him every morning.",
+        "hi": "Is sentence mein 'envisage' ka matlab hai: kalpana karna, sochna."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "lens",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "लेंस, शीशा",
+        "hinglish": "lens, sheesha"
+      },
+      "example": {
+        "en": "\"Goat seven is too close to the road,\" she would say, with one eye at the lens of her telescope.",
+        "hi": "Is sentence mein 'lens' ka matlab hai: lens, sheesha."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "motive",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "उद्देश्य, मकसद",
+        "hinglish": "maksad"
+      },
+      "example": {
+        "en": "Pablo decided that her motive was to spoil his breakfast, and he stopped answering.",
+        "hi": "Is sentence mein 'motive' ka matlab hai: maksad."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "spoil",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "खराब करना",
+        "hinglish": "kharab karna"
+      },
+      "example": {
+        "en": "Pablo decided that her motive was to spoil his breakfast, and he stopped answering.",
+        "hi": "Is sentence mein 'spoil' ka matlab hai: kharab karna."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "bacterial",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "जीवाणु संबंधी",
+        "hinglish": "jeevanu se sambandhit"
+      },
+      "example": {
+        "en": "One wet spring, cases of a bacterial disease began to multiply on nearby farms.",
+        "hi": "Is sentence mein 'bacterial' ka matlab hai: jeevanu se sambandhit."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "multiply",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "गुणा करना, बढ़ना",
+        "hinglish": "guna karna, badhna"
+      },
+      "example": {
+        "en": "One wet spring, cases of a bacterial disease began to multiply on nearby farms.",
+        "hi": "Is sentence mein 'multiply' ka matlab hai: guna karna, badhna."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "provided",
+      "pos": "conjunction",
+      "hindi": {
+        "devanagari": "शर्त यह है कि",
+        "hinglish": "shart ye hai ki"
+      },
+      "example": {
+        "en": "The vet could save an animal, provided he saw it on the very first day.",
+        "hi": "Is sentence mein 'provided' ka matlab hai: shart ye hai ki."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "indispensable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "अत्यावश्यक, जिसके बिना न चले",
+        "hinglish": "bahut zaroori, jiske bina na chale"
+      },
+      "example": {
+        "en": "\"Tower to ground,\" says the indispensable voice. \"You are clear to open the gate.\"",
+        "hi": "Is sentence mein 'indispensable' ka matlab hai: bahut zaroori, jiske bina na chale."
+      },
+      "chapterId": "the-pilot-on-the-porch",
+      "chapterTitle": "The Pilot on the Porch"
+    },
+    {
+      "word": "implication",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "निहित अर्थ, परिणाम",
+        "hinglish": "chhupa matlab, nateeja"
+      },
+      "example": {
+        "en": "The bite looks small, but nobody knows the dog, and that has a serious implication.",
+        "hi": "Is sentence mein 'implication' ka matlab hai: chhupa matlab, nateeja."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "expose",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "उजागर करना, सामने लाना",
+        "hinglish": "ujagar karna, saamne lana"
+      },
+      "example": {
+        "en": "A strange dog can expose a person to rabies, which is almost always deadly once signs appear.",
+        "hi": "Is sentence mein 'expose' ka matlab hai: ujagar karna, saamne lana."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "gadget",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "छोटा यंत्र",
+        "hinglish": "chhota yantra / device"
+      },
+      "example": {
+        "en": "The first treatment needs no clever gadget and no up-to-date machine.",
+        "hi": "Is sentence mein 'gadget' ka matlab hai: chhota yantra / device."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "up-to-date",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "अद्यतन, नवीनतम",
+        "hinglish": "naya, latest jaankari wala"
+      },
+      "example": {
+        "en": "The first treatment needs no clever gadget and no up-to-date machine.",
+        "hi": "Is sentence mein 'up-to-date' ka matlab hai: naya, latest jaankari wala."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "splash",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "छींटे पड़ना",
+        "hinglish": "chheente padna"
+      },
+      "example": {
+        "en": "The nurse lets water from the tap splash over the wound, and she uses plenty of soap.",
+        "hi": "Is sentence mein 'splash' ka matlab hai: chheente padna."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "irrelevant",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "अप्रासंगिक",
+        "hinglish": "bina matlab ka, topic se bahar"
+      },
+      "example": {
+        "en": "Being late is irrelevant now, because good washing can remove much of the virus.",
+        "hi": "Is sentence mein 'irrelevant' ka matlab hai: bina matlab ka, topic se bahar."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "suitable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "उपयुक्त",
+        "hinglish": "theek, munasib"
+      },
+      "example": {
+        "en": "Next she treats the wound with a suitable medicine, such as iodine.",
+        "hi": "Is sentence mein 'suitable' ka matlab hai: theek, munasib."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "versus",
+      "pos": "preposition",
+      "hindi": {
+        "devanagari": "के विरुद्ध, बनाम",
+        "hinglish": "ke khilaf, banaam"
+      },
+      "example": {
+        "en": "Then come the injections, and it is a race: the body's defences versus a fierce enemy.",
+        "hi": "Is sentence mein 'versus' ka matlab hai: ke khilaf, banaam."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "fierce",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "उग्र, भयंकर",
+        "hinglish": "ugra, bhayankar"
+      },
+      "example": {
+        "en": "Then come the injections, and it is a race: the body's defences versus a fierce enemy.",
+        "hi": "Is sentence mein 'fierce' ka matlab hai: ugra, bhayankar."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "personnel",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कर्मचारीगण",
+        "hinglish": "karmchari log"
+      },
+      "example": {
+        "en": "Clinic personnel tell the man to return for every dose, even if he feels perfectly well.",
+        "hi": "Is sentence mein 'personnel' ka matlab hai: karmchari log."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "outlook",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दृष्टिकोण, संभावना",
+        "hinglish": "nazariya, sambhavna"
+      },
+      "example": {
+        "en": "If all this is done in time, the outlook is excellent.",
+        "hi": "Is sentence mein 'outlook' ka matlab hai: nazariya, sambhavna."
+      },
+      "chapterId": "fifteen-minutes-at-the-tap",
+      "chapterTitle": "Fifteen Minutes at the Tap"
+    },
+    {
+      "word": "propose",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "प्रस्ताव रखना",
+        "hinglish": "prastav rakhna"
+      },
+      "example": {
+        "en": "My name is Rafael, and I once tried to propose to my girlfriend in an airport.",
+        "hi": "Is sentence mein 'propose' ka matlab hai: prastav rakhna."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "timid",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "डरपोक, संकोची",
+        "hinglish": "darpok, sankochi"
+      },
+      "example": {
+        "en": "Learn from me, especially if you are as timid as I am.",
+        "hi": "Is sentence mein 'timid' ka matlab hai: darpok, sankochi."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "block",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "रोकना, खंड",
+        "hinglish": "rokna, hissa"
+      },
+      "example": {
+        "en": "First, stay away from the baggage carousel, where people with suitcases block everything.",
+        "hi": "Is sentence mein 'block' ka matlab hai: rokna, hissa."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "cooperation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सहयोग",
+        "hinglish": "sahyog"
+      },
+      "example": {
+        "en": "Second, ask a friend for help, because a surprise needs cooperation.",
+        "hi": "Is sentence mein 'cooperation' ka matlab hai: sahyog."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "extinguisher",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "अग्निशामक",
+        "hinglish": "aag bujhane wala yantra"
+      },
+      "example": {
+        "en": "Third, skip the candles, or a guard will come running with a fire extinguisher.",
+        "hi": "Is sentence mein 'extinguisher' ka matlab hai: aag bujhane wala yantra."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "roast",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "भूनना",
+        "hinglish": "bhoonna"
+      },
+      "example": {
+        "en": "Fourth, do not hide the ring inside a roast chicken sandwich.",
+        "hi": "Is sentence mein 'roast' ka matlab hai: bhoonna."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "foreseeable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "पूर्वानुमेय, निकट भविष्य",
+        "hinglish": "pehle se socha ja sakne wala, nazdeek bhavishya"
+      },
+      "example": {
+        "en": "The planes are not malevolent, but it is foreseeable that one will roar past as you speak.",
+        "hi": "Is sentence mein 'foreseeable' ka matlab hai: pehle se socha ja sakne wala, nazdeek bhavishya."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "scrap",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "रद्दी, टुकड़ा",
+        "hinglish": "raddi, tukda"
+      },
+      "example": {
+        "en": "One did, and she saw me kneel and thought I was looking for a scrap of chicken.",
+        "hi": "Is sentence mein 'scrap' ka matlab hai: raddi, tukda."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "irony",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "विडंबना, व्यंग्य",
+        "hinglish": "vidambana, ulta matlab"
+      },
+      "example": {
+        "en": "The irony is that she understood only when she bit on something hard.",
+        "hi": "Is sentence mein 'irony' ka matlab hai: vidambana, ulta matlab."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "malevolent",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "द्वेषपूर्ण, बुरा चाहने वाला",
+        "hinglish": "bura chahne wala"
+      },
+      "example": {
+        "en": "The planes are not malevolent, but it is foreseeable that one will roar past as you speak.",
+        "hi": "Is sentence mein 'malevolent' ka matlab hai: bura chahne wala."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "carousel",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "झूला, घूमने वाला चक्कर",
+        "hinglish": "jhoola, ghoomne wala chakkar"
+      },
+      "example": {
+        "en": "First, stay away from the baggage carousel, where people with suitcases block everything.",
+        "hi": "Is sentence mein 'carousel' ka matlab hai: jhoola, ghoomne wala chakkar."
+      },
+      "chapterId": "how-to-propose-in-an-airport",
+      "chapterTitle": "How to Propose in an Airport"
+    },
+    {
+      "word": "hallowed",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "पवित्र",
+        "hinglish": "pavitra"
+      },
+      "example": {
+        "en": "Tessa: Mrs. Moss, students call your little kitchen hallowed ground.",
+        "hi": "Is sentence mein 'hallowed' ka matlab hai: pavitra."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "succession",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "उत्तराधिकार, क्रम",
+        "hinglish": "uttaradhikar, kram"
+      },
+      "example": {
+        "en": "Mrs. Moss: A succession of homesick children knocked until dawn, so I made toast.",
+        "hi": "Is sentence mein 'succession' ka matlab hai: uttaradhikar, kram."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "extravagance",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "फिजूलखर्ची",
+        "hinglish": "fizool-kharchi"
+      },
+      "example": {
+        "en": "Mrs. Moss: He called it an extravagance and asked me to report the wastage every week.",
+        "hi": "Is sentence mein 'extravagance' ka matlab hai: fizool-kharchi."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "wastage",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "बर्बादी",
+        "hinglish": "barbadi"
+      },
+      "example": {
+        "en": "Mrs. Moss: He called it an extravagance and asked me to report the wastage every week.",
+        "hi": "Is sentence mein 'wastage' ka matlab hai: barbadi."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "undoubtedly",
+      "pos": "adverb",
+      "hindi": {
+        "devanagari": "निस्संदेह",
+        "hinglish": "bina shak ke"
+      },
+      "example": {
+        "en": "The number was always zero, which was undoubtedly true, because children here eat even the crusts.",
+        "hi": "Is sentence mein 'undoubtedly' ka matlab hai: bina shak ke."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "anecdote",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "छोटी कहानी, किस्सा",
+        "hinglish": "chhoti kahani, kissa"
+      },
+      "example": {
+        "en": "Tessa: Is there an anecdote you can share?",
+        "hi": "Is sentence mein 'anecdote' ka matlab hai: chhoti kahani, kissa."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "hostile",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "शत्रुतापूर्ण",
+        "hinglish": "dushmani bhara"
+      },
+      "example": {
+        "en": "Mrs. Moss: One boy, hostile to everyone, used to haul his trunk to the gate every Sunday.",
+        "hi": "Is sentence mein 'hostile' ka matlab hai: dushmani bhara."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "haul",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "खींचकर ले जाना",
+        "hinglish": "kheenchkar le jana"
+      },
+      "example": {
+        "en": "Mrs. Moss: One boy, hostile to everyone, used to haul his trunk to the gate every Sunday.",
+        "hi": "Is sentence mein 'haul' ka matlab hai: kheenchkar le jana."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "calibre",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "योग्यता, स्तर",
+        "hinglish": "yogyata, star"
+      },
+      "example": {
+        "en": "He is now a doctor of great calibre, and he still writes to me every spring.",
+        "hi": "Is sentence mein 'calibre' ka matlab hai: yogyata, star."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "reclaim",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "वापस लेना, सुधारना",
+        "hinglish": "wapas lena, sudharna"
+      },
+      "example": {
+        "en": "Mrs. Moss: I want to reclaim my nights. You will make the toast, as nobody knocks more than you.",
+        "hi": "Is sentence mein 'reclaim' ka matlab hai: wapas lena, sudharna."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "energetic",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "ऊर्जावान",
+        "hinglish": "urja se bhara"
+      },
+      "example": {
+        "en": "Tessa: You still look energetic, so why retire? And who will make the toast?",
+        "hi": "Is sentence mein 'energetic' ka matlab hai: urja se bhara."
+      },
+      "chapterId": "thirty-years-of-midnight-toast",
+      "chapterTitle": "Thirty Years of Midnight Toast"
+    },
+    {
+      "word": "flora",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "वनस्पति",
+        "hinglish": "vanaspati, ped-paudhe"
+      },
+      "example": {
+        "en": "A coral reef may look like a garden of stones and strange flora.",
+        "hi": "Is sentence mein 'flora' ka matlab hai: vanaspati, ped-paudhe."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "successive",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "लगातार, क्रमिक",
+        "hinglish": "lagatar, ek ke baad ek"
+      },
+      "example": {
+        "en": "Each builds a hard cup, often identical to the next, and successive generations build on top.",
+        "hi": "Is sentence mein 'successive' ka matlab hai: lagatar, ek ke baad ek."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "ambitious",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "महत्त्वाकांक्षी",
+        "hinglish": "bade sapne wala"
+      },
+      "example": {
+        "en": "In comparison with its builders, the reef is huge, a truly ambitious project.",
+        "hi": "Is sentence mein 'ambitious' ka matlab hai: bade sapne wala."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "fuel",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "ईंधन",
+        "hinglish": "indhan"
+      },
+      "example": {
+        "en": "They make food from sunlight, which supplies much of the fuel that the coral needs.",
+        "hi": "Is sentence mein 'fuel' ka matlab hai: indhan."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "celestial",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "आकाशीय",
+        "hinglish": "aakash se sambandhit"
+      },
+      "example": {
+        "en": "Once a year, by some celestial clock, many corals release their eggs almost together.",
+        "hi": "Is sentence mein 'celestial' ka matlab hai: aakash se sambandhit."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "adventure",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "रोमांच, साहसिक कार्य",
+        "hinglish": "romanch, sahasik kaam"
+      },
+      "example": {
+        "en": "Then the young begin their adventure, drifting until they can crawl onto a new home.",
+        "hi": "Is sentence mein 'adventure' ka matlab hai: romanch, sahasik kaam."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "crawl",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "रेंगना",
+        "hinglish": "rengna"
+      },
+      "example": {
+        "en": "Then the young begin their adventure, drifting until they can crawl onto a new home.",
+        "hi": "Is sentence mein 'crawl' ka matlab hai: rengna."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "herbivore",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "शाकाहारी",
+        "hinglish": "shakahari janwar"
+      },
+      "example": {
+        "en": "A reef also needs every herbivore it can get, such as the parrotfish.",
+        "hi": "Is sentence mein 'herbivore' ka matlab hai: shakahari janwar."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "coral",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "मूँगा",
+        "hinglish": "moonga"
+      },
+      "example": {
+        "en": "A coral reef may look like a garden of stones and strange flora.",
+        "hi": "Is sentence mein 'coral' ka matlab hai: moonga."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "identical",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "एक जैसा, समान",
+        "hinglish": "ek jaisa, bilkul samaan"
+      },
+      "example": {
+        "en": "Each builds a hard cup, often identical to the next, and successive generations build on top.",
+        "hi": "Is sentence mein 'identical' ka matlab hai: ek jaisa, bilkul samaan."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "comparison",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "तुलना",
+        "hinglish": "tulna"
+      },
+      "example": {
+        "en": "In comparison with its builders, the reef is huge, a truly ambitious project.",
+        "hi": "Is sentence mein 'comparison' ka matlab hai: tulna."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "function",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "कार्य, काम",
+        "hinglish": "kaam, karya"
+      },
+      "example": {
+        "en": "Many corals also have plant-like guests inside, which perform a vital function.",
+        "hi": "Is sentence mein 'function' ka matlab hai: kaam, karya."
+      },
+      "chapterId": "the-animal-that-looks-like-a-rock",
+      "chapterTitle": "The Animal That Looks Like a Rock"
+    },
+    {
+      "word": "hawk",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "बाज",
+        "hinglish": "baaz"
+      },
+      "example": {
+        "en": "After ten weeks at the rescue centre, the hawk was in excellent condition.",
+        "hi": "Is sentence mein 'hawk' ka matlab hai: baaz."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "condition",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "हालत, शर्त",
+        "hinglish": "haalat, shart"
+      },
+      "example": {
+        "en": "After ten weeks at the rescue centre, the hawk was in excellent condition.",
+        "hi": "Is sentence mein 'condition' ka matlab hai: haalat, shart."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "rarity",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दुर्लभता",
+        "hinglish": "durlabhta, kam milna"
+      },
+      "example": {
+        "en": "Such a bird was a rarity, and Marek felt an obligation to free it properly.",
+        "hi": "Is sentence mein 'rarity' ka matlab hai: durlabhta, kam milna."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "obligation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दायित्व, मजबूरी",
+        "hinglish": "zimmedari, majboori"
+      },
+      "example": {
+        "en": "Such a bird was a rarity, and Marek felt an obligation to free it properly.",
+        "hi": "Is sentence mein 'obligation' ka matlab hai: zimmedari, majboori."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "captivity",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कैद",
+        "hinglish": "kaid"
+      },
+      "example": {
+        "en": "After captivity a bird can be nervous, so he planned a quiet morning with no ceremony.",
+        "hi": "Is sentence mein 'captivity' ka matlab hai: kaid."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "ceremony",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "समारोह, रस्म",
+        "hinglish": "samaroh, rasm"
+      },
+      "example": {
+        "en": "After captivity a bird can be nervous, so he planned a quiet morning with no ceremony.",
+        "hi": "Is sentence mein 'ceremony' ka matlab hai: samaroh, rasm."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "scenery",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दृश्य, नज़ारा",
+        "hinglish": "nazara"
+      },
+      "example": {
+        "en": "Marek opened the box, and the hawk looked at the scenery, then at the band, and stayed inside.",
+        "hi": "Is sentence mein 'scenery' ka matlab hai: nazara."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "technique",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "तकनीक",
+        "hinglish": "takneek, tareeka"
+      },
+      "example": {
+        "en": "He tried every technique he knew: he stepped back, he waved, he even whistled.",
+        "hi": "Is sentence mein 'technique' ka matlab hai: takneek, tareeka."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "effective",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "प्रभावी",
+        "hinglish": "asar-daar"
+      },
+      "example": {
+        "en": "Nothing was effective, and the band played the same song four times.",
+        "hi": "Is sentence mein 'effective' ka matlab hai: asar-daar."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "thirsty",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "प्यासा",
+        "hinglish": "pyasa"
+      },
+      "example": {
+        "en": "The children grew thirsty, and the mayor asked where the lavatory was.",
+        "hi": "Is sentence mein 'thirsty' ka matlab hai: pyasa."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "lavatory",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "शौचालय",
+        "hinglish": "shauchalay"
+      },
+      "example": {
+        "en": "The children grew thirsty, and the mayor asked where the lavatory was.",
+        "hi": "Is sentence mein 'lavatory' ka matlab hai: shauchalay."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "censure",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "निंदा करना",
+        "hinglish": "ninda karna"
+      },
+      "example": {
+        "en": "By noon only the boss was left, and she stayed to censure Marek.",
+        "hi": "Is sentence mein 'censure' ka matlab hai: ninda karna."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "shorthand",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "आशुलिपि",
+        "hinglish": "tez likhne ki vidhi"
+      },
+      "example": {
+        "en": "When she left too, Marek sat on the grass and wrote two words in shorthand: \"Not today.\"",
+        "hi": "Is sentence mein 'shorthand' ka matlab hai: tez likhne ki vidhi."
+      },
+      "chapterId": "the-hawk-who-would-not-leave",
+      "chapterTitle": "The Hawk Who Would Not Leave"
+    },
+    {
+      "word": "bachelor",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कुँवारा",
+        "hinglish": "kunwara"
+      },
+      "example": {
+        "en": "\"Your rent is late,\" Celeste told the young bachelor in her old stable by the salt pans.",
+        "hi": "Is sentence mein 'bachelor' ka matlab hai: kunwara."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "stable",
+      "pos": "adjective/noun",
+      "hindi": {
+        "devanagari": "स्थिर / अस्तबल",
+        "hinglish": "sthir / astabal"
+      },
+      "example": {
+        "en": "\"Your rent is late,\" Celeste told the young bachelor in her old stable by the salt pans.",
+        "hi": "Is sentence mein 'stable' ka matlab hai: sthir / astabal."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "respond",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "जवाब देना",
+        "hinglish": "jawab dena"
+      },
+      "example": {
+        "en": "\"Let me respond,\" said Nico, and he held up a sketch of men raking salt.",
+        "hi": "Is sentence mein 'respond' ka matlab hai: jawab dena."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "sketch",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "रेखाचित्र, खाका",
+        "hinglish": "rekha-chitra, khaka"
+      },
+      "example": {
+        "en": "\"Let me respond,\" said Nico, and he held up a sketch of men raking salt.",
+        "hi": "Is sentence mein 'sketch' ka matlab hai: rekha-chitra, khaka."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "maintenance",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "रखरखाव",
+        "hinglish": "rakh-rakhav"
+      },
+      "example": {
+        "en": "\"I am not an art dealer,\" she said, \"and roof maintenance costs money.\"",
+        "hi": "Is sentence mein 'maintenance' ka matlab hai: rakh-rakhav."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "muscle",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "मांसपेशी",
+        "hinglish": "maanspeshi"
+      },
+      "example": {
+        "en": "\"Then I will pay in muscle and tug your salt cart.\"",
+        "hi": "Is sentence mein 'muscle' ka matlab hai: maanspeshi."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "tug",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "झटके से खींचना",
+        "hinglish": "jhatke se kheenchna"
+      },
+      "example": {
+        "en": "\"Then I will pay in muscle and tug your salt cart.\"",
+        "hi": "Is sentence mein 'tug' ka matlab hai: jhatke se kheenchna."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "generous",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "उदार",
+        "hinglish": "udaar, dil ka bada"
+      },
+      "example": {
+        "en": "Celeste did not feel generous, but her back hurt, so she agreed.",
+        "hi": "Is sentence mein 'generous' ka matlab hai: udaar, dil ka bada."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "exhibition",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "प्रदर्शनी",
+        "hinglish": "pradarshani"
+      },
+      "example": {
+        "en": "In September, Nico asked to show his drawings at a town exhibition.",
+        "hi": "Is sentence mein 'exhibition' ka matlab hai: pradarshani."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "direction",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दिशा, निर्देश",
+        "hinglish": "disha, nirdesh"
+      },
+      "example": {
+        "en": "When she walked into the hall, every head turned in her direction.",
+        "hi": "Is sentence mein 'direction' ka matlab hai: disha, nirdesh."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "twofold",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "दोगुना",
+        "hinglish": "doguna"
+      },
+      "example": {
+        "en": "\"Ask him for twofold,\" she said, \"because that is my mouth.\"",
+        "hi": "Is sentence mein 'twofold' ka matlab hai: doguna."
+      },
+      "chapterId": "the-price-of-an-open-mouth",
+      "chapterTitle": "The Price of an Open Mouth"
+    },
+    {
+      "word": "concert",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "संगीत कार्यक्रम",
+        "hinglish": "sangeet karyakram"
+      },
+      "example": {
+        "en": "Keiko was a volunteer at a lakeside camp and had to arrange a concert.",
+        "hi": "Is sentence mein 'concert' ka matlab hai: sangeet karyakram."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "supply",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "आपूर्ति",
+        "hinglish": "aapoorti, dena"
+      },
+      "example": {
+        "en": "She put out a supply of biscuits and invited singers to enroll at the office.",
+        "hi": "Is sentence mein 'supply' ka matlab hai: aapoorti, dena."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "enroll",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "नाम लिखाना, भर्ती होना",
+        "hinglish": "naam likhana, bharti hona"
+      },
+      "example": {
+        "en": "She put out a supply of biscuits and invited singers to enroll at the office.",
+        "hi": "Is sentence mein 'enroll' ka matlab hai: naam likhana, bharti hona."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "dock",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "गोदी, बंदरगाह का किनारा",
+        "hinglish": "godi, bandargah ka kinara"
+      },
+      "example": {
+        "en": "On Saturday night he stood on the dock with his guitar and began.",
+        "hi": "Is sentence mein 'dock' ka matlab hai: godi, bandargah ka kinara."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "refrain",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "परहेज़ करना, रुकना",
+        "hinglish": "parhez karna, rukna"
+      },
+      "example": {
+        "en": "The refrain, \"Pack your bags and go,\" came back after every line.",
+        "hi": "Is sentence mein 'refrain' ka matlab hai: parhez karna, rukna."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "pack",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "बाँधना, गठरी",
+        "hinglish": "baandhna, gathri"
+      },
+      "example": {
+        "en": "The refrain, \"Pack your bags and go,\" came back after every line.",
+        "hi": "Is sentence mein 'pack' ka matlab hai: baandhna, gathri."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "unconcerned",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "बेफिक्र",
+        "hinglish": "befikr"
+      },
+      "example": {
+        "en": "At first the campers seemed unconcerned.",
+        "hi": "Is sentence mein 'unconcerned' ka matlab hai: befikr."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "opposite",
+      "pos": "adjective/preposition",
+      "hindi": {
+        "devanagari": "विपरीत, सामने",
+        "hinglish": "ulta, saamne"
+      },
+      "example": {
+        "en": "Soon quite the opposite was true, and one family began to fold their chairs.",
+        "hi": "Is sentence mein 'opposite' ka matlab hai: ulta, saamne."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "probable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "संभावित",
+        "hinglish": "sambhavit, ho sakta hai"
+      },
+      "example": {
+        "en": "\"It is probable that he will stop soon,\" Keiko told them.",
+        "hi": "Is sentence mein 'probable' ka matlab hai: sambhavit, ho sakta hai."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "cue",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "संकेत",
+        "hinglish": "sanket, ishara"
+      },
+      "example": {
+        "en": "He was waiting for her cue to stop, but she did not know that.",
+        "hi": "Is sentence mein 'cue' ka matlab hai: sanket, ishara."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "absorb",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "सोखना, आत्मसात करना",
+        "hinglish": "sokhna, apna lena"
+      },
+      "example": {
+        "en": "Then the tune began to absorb her, and she sang with her eyes shut.",
+        "hi": "Is sentence mein 'absorb' ka matlab hai: sokhna, apna lena."
+      },
+      "chapterId": "the-one-song-of-mr-pratt",
+      "chapterTitle": "The One Song of Mr. Pratt"
+    },
+    {
+      "word": "ingredient",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सामग्री, घटक",
+        "hinglish": "samagri, ghatak"
+      },
+      "example": {
+        "en": "The main ingredient of their books was simply clay from the banks of rivers.",
+        "hi": "Is sentence mein 'ingredient' ka matlab hai: samagri, ghatak."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "clay",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "मिट्टी",
+        "hinglish": "mitti"
+      },
+      "example": {
+        "en": "The main ingredient of their books was simply clay from the banks of rivers.",
+        "hi": "Is sentence mein 'clay' ka matlab hai: mitti."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "availability",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "उपलब्धता",
+        "hinglish": "uplabdhata, milna"
+      },
+      "example": {
+        "en": "Its availability was a great advantage, because it cost almost nothing.",
+        "hi": "Is sentence mein 'availability' ka matlab hai: uplabdhata, milna."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "document",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दस्तावेज़",
+        "hinglish": "dastavez"
+      },
+      "example": {
+        "en": "A typical tablet is a dull document about daily life.",
+        "hi": "Is sentence mein 'document' ka matlab hai: dastavez."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "distribute",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "बाँटना",
+        "hinglish": "baantna"
+      },
+      "example": {
+        "en": "It may show how much grain an official had to distribute, or who owned some sheep.",
+        "hi": "Is sentence mein 'distribute' ka matlab hai: baantna."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "attach",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "जोड़ना, लगाना",
+        "hinglish": "jodna, lagana"
+      },
+      "example": {
+        "en": "They would also attach small clay labels to goods.",
+        "hi": "Is sentence mein 'attach' ka matlab hai: jodna, lagana."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "legislation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कानून, विधान",
+        "hinglish": "kanoon, vidhan"
+      },
+      "example": {
+        "en": "Some tablets contain early legislation, such as the price of hurting another person.",
+        "hi": "Is sentence mein 'legislation' ka matlab hai: kanoon, vidhan."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "entertainment",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "मनोरंजन",
+        "hinglish": "manoranjan"
+      },
+      "example": {
+        "en": "Others were written for entertainment, with long tales of kings and monsters.",
+        "hi": "Is sentence mein 'entertainment' ka matlab hai: manoranjan."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "humour",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "हास्य",
+        "hinglish": "haasya, mazaak"
+      },
+      "example": {
+        "en": "There are even proverbs that show a dry sense of humour.",
+        "hi": "Is sentence mein 'humour' ka matlab hai: haasya, mazaak."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "attack",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "हमला",
+        "hinglish": "hamla"
+      },
+      "example": {
+        "en": "So an attack that destroyed a palace could help a writer's creation survive.",
+        "hi": "Is sentence mein 'attack' ka matlab hai: hamla."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "creation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "रचना, सृष्टि",
+        "hinglish": "rachna, srishti"
+      },
+      "example": {
+        "en": "So an attack that destroyed a palace could help a writer's creation survive.",
+        "hi": "Is sentence mein 'creation' ka matlab hai: rachna, srishti."
+      },
+      "chapterId": "letters-in-mud",
+      "chapterTitle": "Letters in Mud"
+    },
+    {
+      "word": "smell",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "गंध, सूँघना",
+        "hinglish": "gandh, soonghna"
+      },
+      "example": {
+        "en": "The room still seemed to smell of oil and pine.",
+        "hi": "Is sentence mein 'smell' ka matlab hai: gandh, soonghna."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "stereoscopic",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "त्रिविमीय, 3D जैसा",
+        "hinglish": "teen-ayami, 3D jaisa"
+      },
+      "example": {
+        "en": "He used to make stereoscopic viewers, boxes that gave flat photos real depth.",
+        "hi": "Is sentence mein 'stereoscopic' ka matlab hai: teen-ayami, 3D jaisa."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "principle",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सिद्धांत",
+        "hinglish": "siddhant, usool"
+      },
+      "example": {
+        "en": "He had one principle: a box was finished when you could see your face in it.",
+        "hi": "Is sentence mein 'principle' ka matlab hai: siddhant, usool."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "participate",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "भाग लेना",
+        "hinglish": "bhaag lena"
+      },
+      "example": {
+        "en": "At eight, Anouk was allowed to participate, and her job was to polish the lids.",
+        "hi": "Is sentence mein 'participate' ka matlab hai: bhaag lena."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "polish",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "चमकाना",
+        "hinglish": "chamkana"
+      },
+      "example": {
+        "en": "At eight, Anouk was allowed to participate, and her job was to polish the lids.",
+        "hi": "Is sentence mein 'polish' ka matlab hai: chamkana."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "tedious",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "उबाऊ",
+        "hinglish": "ubau, thaka dene wala"
+      },
+      "example": {
+        "en": "She found it tedious, but he sat beside her for hours, a box against his thigh.",
+        "hi": "Is sentence mein 'tedious' ka matlab hai: ubau, thaka dene wala."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "thigh",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "जाँघ",
+        "hinglish": "jaangh"
+      },
+      "example": {
+        "en": "She found it tedious, but he sat beside her for hours, a box against his thigh.",
+        "hi": "Is sentence mein 'thigh' ka matlab hai: jaangh."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "fashion",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "फ़ैशन, ढंग",
+        "hinglish": "fashion, dhang"
+      },
+      "example": {
+        "en": "She rubbed it in his fashion, in small circles, until the sun went down.",
+        "hi": "Is sentence mein 'fashion' ka matlab hai: fashion, dhang."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "optical",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "दृष्टि संबंधी",
+        "hinglish": "aankh / roshni se sambandhit"
+      },
+      "example": {
+        "en": "Then she lit the lamp and looked through the optical glass of the box.",
+        "hi": "Is sentence mein 'optical' ka matlab hai: aankh / roshni se sambandhit."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "darkroom",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "अंधेरा कमरा (फोटो का)",
+        "hinglish": "andhera kamra (photo ka)"
+      },
+      "example": {
+        "en": "He must have printed it in his tiny darkroom, and he had never said a word.",
+        "hi": "Is sentence mein 'darkroom' ka matlab hai: andhera kamra (photo ka)."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "source",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "स्रोत",
+        "hinglish": "srot, jahan se aaya"
+      },
+      "example": {
+        "en": "Were those hours the source of her love of pictures?",
+        "hi": "Is sentence mein 'source' ka matlab hai: srot, jahan se aaya."
+      },
+      "chapterId": "the-last-box-on-the-bench",
+      "chapterTitle": "The Last Box on the Bench"
+    },
+    {
+      "word": "familiarise",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "परिचित कराना",
+        "hinglish": "parichit karana, jaan-pehchan karana"
+      },
+      "example": {
+        "en": "To all guests: please familiarise yourselves with this notice before entering the shipyard.",
+        "hi": "Is sentence mein 'familiarise' ka matlab hai: parichit karana, jaan-pehchan karana."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "caustic",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "क्षारक, जलाने वाला",
+        "hinglish": "jala dene wala, tez"
+      },
+      "example": {
+        "en": "At nine this morning, a drum of caustic cleaner broke open beside the main gate.",
+        "hi": "Is sentence mein 'caustic' ka matlab hai: jala dene wala, tez."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "overall",
+      "pos": "adjective/adverb",
+      "hindi": {
+        "devanagari": "कुल मिलाकर",
+        "hinglish": "kul milakar"
+      },
+      "example": {
+        "en": "The yard is safe overall, but the ground there is still wet.",
+        "hi": "Is sentence mein 'overall' ka matlab hai: kul milakar."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "district",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "ज़िला",
+        "hinglish": "zila"
+      },
+      "example": {
+        "en": "Please enter from District Road and follow the blue flags.",
+        "hi": "Is sentence mein 'district' ka matlab hai: zila."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "chest",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "छाती / संदूक",
+        "hinglish": "chhati / sandook"
+      },
+      "example": {
+        "en": "If your skin stings or your chest feels tight, do not wait for a verbal warning.",
+        "hi": "Is sentence mein 'chest' ka matlab hai: chhati / sandook."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "verbal",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "मौखिक, शब्दों का",
+        "hinglish": "moukhik, shabdon ka"
+      },
+      "example": {
+        "en": "If your skin stings or your chest feels tight, do not wait for a verbal warning.",
+        "hi": "Is sentence mein 'verbal' ka matlab hai: moukhik, shabdon ka."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "compile",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "संकलित करना",
+        "hinglish": "ikatha karke banana"
+      },
+      "example": {
+        "en": "He will also compile a list of everyone who passed the gate this morning.",
+        "hi": "Is sentence mein 'compile' ka matlab hai: ikatha karke banana."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "actual",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "वास्तविक",
+        "hinglish": "asli, vastavik"
+      },
+      "example": {
+        "en": "The actual launch has been moved from noon to two o'clock.",
+        "hi": "Is sentence mein 'actual' ka matlab hai: asli, vastavik."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "radiate",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "फैलना, विकिरण करना",
+        "hinglish": "phailna, kirnein nikalna"
+      },
+      "example": {
+        "en": "Heaters will radiate warmth beside the seats while you wait.",
+        "hi": "Is sentence mein 'radiate' ka matlab hai: phailna, kirnein nikalna."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "donation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "दान",
+        "hinglish": "daan"
+      },
+      "example": {
+        "en": "The donation box for the sailors' home will stand next to them.",
+        "hi": "Is sentence mein 'donation' ka matlab hai: daan."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "budget",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "बजट, खर्च की योजना",
+        "hinglish": "budget, kharch ki yojna"
+      },
+      "example": {
+        "en": "Soup was not in our budget, but Henrik has offered to buy it for everyone.",
+        "hi": "Is sentence mein 'budget' ka matlab hai: budget, kharch ki yojna."
+      },
+      "chapterId": "please-read-before-the-launch",
+      "chapterTitle": "Please Read Before the Launch"
+    },
+    {
+      "word": "assume",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "मान लेना",
+        "hinglish": "maan lena"
+      },
+      "example": {
+        "en": "Most of us assume that pepper has no story.",
+        "hi": "Is sentence mein 'assume' ka matlab hai: maan lena."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "shore",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "किनारा",
+        "hinglish": "kinara"
+      },
+      "example": {
+        "en": "Ships carried it from that warm shore to Rome, where cooks put it even in sweet dishes.",
+        "hi": "Is sentence mein 'shore' ka matlab hai: kinara."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "stylish",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "फ़ैशनेबल",
+        "hinglish": "fashionable, style wala"
+      },
+      "example": {
+        "en": "Some rich Romans kept it in stylish silver pots.",
+        "hi": "Is sentence mein 'stylish' ka matlab hai: fashionable, style wala."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "millennium",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सहस्राब्दी, हज़ार साल",
+        "hinglish": "hazaar saal"
+      },
+      "example": {
+        "en": "More than a millennium earlier, someone had put peppercorns up a dead Egyptian king's nose.",
+        "hi": "Is sentence mein 'millennium' ka matlab hai: hazaar saal."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "concept",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "अवधारणा, विचार",
+        "hinglish": "avdharna, vichaar"
+      },
+      "example": {
+        "en": "English still has the \"peppercorn rent\", the concept of a tiny sum that makes a deal legal.",
+        "hi": "Is sentence mein 'concept' ka matlab hai: avdharna, vichaar."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "purchase",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "खरीदना",
+        "hinglish": "khareedna"
+      },
+      "example": {
+        "en": "Today you can purchase a whole jar for very little.",
+        "hi": "Is sentence mein 'purchase' ka matlab hai: khareedna."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "enhance",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "बढ़ाना, सुधारना",
+        "hinglish": "badhana, sudharna"
+      },
+      "example": {
+        "en": "Grind it just before eating to enhance the smell.",
+        "hi": "Is sentence mein 'enhance' ka matlab hai: badhana, sudharna."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "convention",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "सम्मेलन / परंपरा",
+        "hinglish": "sammelan / parampara"
+      },
+      "example": {
+        "en": "By convention it now shares a stand with salt, a strange destiny for a former treasure.",
+        "hi": "Is sentence mein 'convention' ka matlab hai: sammelan / parampara."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "destiny",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "भाग्य, किस्मत",
+        "hinglish": "bhagya, kismat"
+      },
+      "example": {
+        "en": "By convention it now shares a stand with salt, a strange destiny for a former treasure.",
+        "hi": "Is sentence mein 'destiny' ka matlab hai: bhagya, kismat."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "stare",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "घूरना",
+        "hinglish": "ghoorna"
+      },
+      "example": {
+        "en": "A Roman would stare at the way we pepper a boiled egg without even looking.",
+        "hi": "Is sentence mein 'stare' ka matlab hai: ghoorna."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "pepper",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "काली मिर्च",
+        "hinglish": "kali mirch"
+      },
+      "example": {
+        "en": "Most of us assume that pepper has no story.",
+        "hi": "Is sentence mein 'pepper' ka matlab hai: kali mirch."
+      },
+      "chapterId": "pepper-was-a-big-deal",
+      "chapterTitle": "Pepper Was a Big Deal"
+    },
+    {
+      "word": "inundate",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "बाढ़ से भर देना, डुबो देना",
+        "hinglish": "baadh se bhar dena"
+      },
+      "example": {
+        "en": "In March his roof gave way, and rain began to inundate the floor.",
+        "hi": "Is sentence mein 'inundate' ka matlab hai: baadh se bhar dena."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "incur",
+      "pos": "verb",
+      "hindi": {
+        "devanagari": "झेलना, उठाना (हानि/खर्च)",
+        "hinglish": "jhelna, uthana (nuksan/kharch)"
+      },
+      "example": {
+        "en": "He did not want to incur a debt, so he planned to close the shop.",
+        "hi": "Is sentence mein 'incur' ka matlab hai: jhelna, uthana (nuksan/kharch)."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "fund",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "कोष, धन",
+        "hinglish": "kosh, paisa"
+      },
+      "example": {
+        "en": "So I put a jam jar by his mirror and wrote \"Roof Fund\" on it.",
+        "hi": "Is sentence mein 'fund' ka matlab hai: kosh, paisa."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "recipient",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "प्राप्तकर्ता",
+        "hinglish": "pane wala"
+      },
+      "example": {
+        "en": "Sal said that he was not a proper recipient of charity, but we ignored him.",
+        "hi": "Is sentence mein 'recipient' ka matlab hai: pane wala."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "studio",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "स्टूडियो",
+        "hinglish": "studio"
+      },
+      "example": {
+        "en": "The dance studio next door helped to finance the work, and so did the optometrist opposite.",
+        "hi": "Is sentence mein 'studio' ka matlab hai: studio."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "finance",
+      "pos": "noun/verb",
+      "hindi": {
+        "devanagari": "वित्त, पैसा",
+        "hinglish": "vitt, paisa"
+      },
+      "example": {
+        "en": "The dance studio next door helped to finance the work, and so did the optometrist opposite.",
+        "hi": "Is sentence mein 'finance' ka matlab hai: vitt, paisa."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "optometrist",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "आँख जाँचने वाला विशेषज्ञ",
+        "hinglish": "aankh jaanchne wala visheshagya"
+      },
+      "example": {
+        "en": "The dance studio next door helped to finance the work, and so did the optometrist opposite.",
+        "hi": "Is sentence mein 'optometrist' ka matlab hai: aankh jaanchne wala visheshagya."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "stash",
+      "pos": "verb/noun",
+      "hindi": {
+        "devanagari": "छिपाकर रखना",
+        "hinglish": "chhipakar rakhna"
+      },
+      "example": {
+        "en": "Even small boys brought coins that they used to stash in old socks.",
+        "hi": "Is sentence mein 'stash' ka matlab hai: chhipakar rakhna."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "gravity",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "गुरुत्वाकर्षण / गंभीरता",
+        "hinglish": "gurutvakarshan / gambhirta"
+      },
+      "example": {
+        "en": "The roof is mended now, and gravity takes the rain into the street, not into his chair.",
+        "hi": "Is sentence mein 'gravity' ka matlab hai: gurutvakarshan / gambhirta."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "equal",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "बराबर",
+        "hinglish": "barabar"
+      },
+      "example": {
+        "en": "Sal has no gift to equal ours, so he is giving free haircuts.",
+        "hi": "Is sentence mein 'equal' ka matlab hai: barabar."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "moderation",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "संयम, संतुलन",
+        "hinglish": "sanyam, santulan"
+      },
+      "example": {
+        "en": "He used to do things in moderation, but he has cut my hair three times this week.",
+        "hi": "Is sentence mein 'moderation' ka matlab hai: sanyam, santulan."
+      },
+      "chapterId": "news-from-our-corner",
+      "chapterTitle": "News from Our Corner"
+    },
+    {
+      "word": "controversial",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "विवादास्पद",
+        "hinglish": "vivad wala"
+      },
+      "example": {
+        "en": "A controversial test ended on Sunday at Odell's bee farm.",
+        "hi": "Is sentence mein 'controversial' ka matlab hai: vivad wala."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    },
+    {
+      "word": "tenant",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "किरायेदार",
+        "hinglish": "kirayedaar"
+      },
+      "example": {
+        "en": "Emil Reyes, a cellist, is the tenant of a cabin there, and his rent is payable in music.",
+        "hi": "Is sentence mein 'tenant' ka matlab hai: kirayedaar."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    },
+    {
+      "word": "payable",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "देय, चुकाने योग्य",
+        "hinglish": "dene layak, chukana hai"
+      },
+      "example": {
+        "en": "Emil Reyes, a cellist, is the tenant of a cabin there, and his rent is payable in music.",
+        "hi": "Is sentence mein 'payable' ka matlab hai: dene layak, chukana hai."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    },
+    {
+      "word": "premise",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "परिसर / आधार-वाक्य",
+        "hinglish": "parisar / aadhar baat"
+      },
+      "example": {
+        "en": "Her neighbours reject this premise, so a town deputy agreed to be an unprejudiced judge.",
+        "hi": "Is sentence mein 'premise' ka matlab hai: parisar / aadhar baat."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    },
+    {
+      "word": "deputy",
+      "pos": "noun",
+      "hindi": {
+        "devanagari": "उप, सहायक",
+        "hinglish": "up, sahayak"
+      },
+      "example": {
+        "en": "Her neighbours reject this premise, so a town deputy agreed to be an unprejudiced judge.",
+        "hi": "Is sentence mein 'deputy' ka matlab hai: up, sahayak."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    },
+    {
+      "word": "unprejudiced",
+      "pos": "adjective",
+      "hindi": {
+        "devanagari": "निष्पक्ष",
+        "hinglish": "nishpaksh, bina bhed-bhav"
+      },
+      "example": {
+        "en": "Her neighbours reject this premise, so a town deputy agreed to be an unprejudiced judge.",
+        "hi": "Is sentence mein 'unprejudiced' ka matlab hai: nishpaksh, bina bhed-bhav."
+      },
+      "chapterId": "cello-fails-to-sweeten-honey",
+      "chapterTitle": "Cello Fails to Sweeten Honey"
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import { getChapterName } from '@/utils'
 import type { ICustomWord } from '@/utils/db/custom-dict-db'
 import { customDictDB, isCustomDictId } from '@/utils/db/custom-dict-db'
 import { deleteCustomDict, deleteCustomWord, readCustomRows, restoreCustomWord, toNameKey, updateCustomDict } from '@/utils/db/custom-dicts'
+import { orFallback } from '@/utils/db/word-book'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useEffect, useMemo, useState } from 'react'
@@ -36,12 +37,17 @@ export default function OwnDictPage() {
   const close = useBackToPractice()
   useLeaveOnEscape(close)
   // Also follows what another tab changes.
+  // A blocked database must not blank the page: it shows as a missing dictionary.
   const data = useLiveQuery(
     () =>
-      customDictDB.transaction('r', customDictDB.dicts, customDictDB.words, async () => {
-        const dict = isCustomDictId(id) ? await customDictDB.dicts.get(id) : undefined
-        return { dict: dict?.deletedAt ? undefined : dict, rows: dict ? await readCustomRows(id) : [] }
-      }),
+      orFallback(
+        () =>
+          customDictDB.transaction('r', customDictDB.dicts, customDictDB.words, async () => {
+            const dict = isCustomDictId(id) ? await customDictDB.dicts.get(id) : undefined
+            return { dict: dict?.deletedAt ? undefined : dict, rows: dict ? await readCustomRows(id) : [] }
+          }),
+        { dict: undefined, rows: [] as ICustomWord[] },
+      ),
     [id],
   )
   // The names of the chapters come from the same copy as everywhere else.

@@ -154,10 +154,9 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     case TypingStateActionType.SETUP_CHAPTER: {
       const newState = createState(action)
       const words = action.payload.shouldShuffle ? shuffle(action.payload.words) : action.payload.words
-      let initialIndex = action.payload.initialIndex ?? 0
-      if (initialIndex >= words.length) {
-        initialIndex = 0
-      }
+      // A corrupt saved index (negative, fractional, NaN, a string) starts over.
+      const { initialIndex: savedIndex = 0 } = action.payload
+      const initialIndex = Number.isInteger(savedIndex) && savedIndex >= 0 && savedIndex < words.length ? savedIndex : 0
       newState.chapterData.index = initialIndex
       newState.isMissingStats = initialIndex > 0 && !action.payload.stats
       newState.chapterData.words = words
@@ -194,16 +193,17 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       state.chapterData.correctCount += count
 
       const wordLog = state.chapterData.userInputLogs[index]
-      wordLog.correctCount += count
+      if (wordLog) wordLog.correctCount += count
       break
     }
     case TypingStateActionType.REPORT_PEEKED_WORD: {
-      state.chapterData.userInputLogs[state.chapterData.index].isPeeked = true
+      const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
+      if (wordLog) wordLog.isPeeked = true
       break
     }
     case TypingStateActionType.REPORT_THINKING_TIME: {
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
-      wordLog.thinkingTime = Math.max(wordLog.thinkingTime ?? 0, action.time)
+      if (wordLog) wordLog.thinkingTime = Math.max(wordLog.thinkingTime ?? 0, action.time)
       break
     }
     case TypingStateActionType.REPORT_WRONG_WORD: {
@@ -212,6 +212,7 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
 
       const letterMistake = action.payload.letterMistake
       const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
+      if (!wordLog) break
       wordLog.wrongCount += 1
       wordLog.LetterMistakes = mergeLetterMistake(wordLog.LetterMistakes, letterMistake)
       const { wrongLetter } = action.payload
@@ -222,6 +223,14 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
     }
     case TypingStateActionType.NEXT_WORD: {
       markFinished(state)
+      // A second dispatch at the last word finishes, as SKIP_WORD and STEP_WORD do,
+      // instead of moving the index past the end.
+      if (state.chapterData.index >= state.chapterData.words.length - 1) {
+        state.isWordOnShow = false
+        state.chapterData.wordCount += 1
+        finish(state)
+        break
+      }
       state.isWordOnShow = false
       state.chapterData.index += 1
       state.chapterData.wordCount += 1

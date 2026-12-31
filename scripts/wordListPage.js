@@ -433,8 +433,6 @@ const renderPage = ({ title, name, description, url, up, data, main, script = ''
 <meta property="og:locale" content="zh_CN" />
 <meta name="format-detection" content="telephone=no" />
 <link rel="icon" href="${up}favicon.ico" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FTEQXFKNF"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3FTEQXFKNF')</script>
 <script>${DARK_MODE}</script>
 <script type="application/ld+json">${JSON.stringify(data)}</script>
 <style>${readShared().colors}${STYLE}</style>

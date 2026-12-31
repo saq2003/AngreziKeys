@@ -60,17 +60,20 @@ export default function BookRow({ word, notation, sound, meaning, note, value, o
     // The setting follows the dictionary in practice, which can be another language.
     const { pronunciation, defaultPronIndex } = LANG_PRON_MAP[sound.language]
     const pron = sound.accent ?? (pronunciation.some((item) => item.pron === type) ? type : pronunciation[defaultPronIndex].pron)
-    // Youdao has らけっと but not ラケット.
     const twin = getTwinSoundSrc(pron, sound.notation)
     const sources = twin ? [twin] : [generateWordSoundSrc(sound.text, pron, sound.notation), generateWordSoundSrc(sound.text, pron)]
     const found = Array.from(new Set(sources)).filter(Boolean)
-    if (found.length === 0) return
     audio?.pause()
     stopSpeaking()
     prepareVoice(pron)
+    // No bundled sound for this language: the system voice reads the word.
+    if (found.length === 0) {
+      speakWord(sound.text, pron, { volume, rate }, sound.notation)
+      return
+    }
     audio = new Audio()
     audio.volume = volume
-    playFirst(audio, found, rate, () => speakWord(sound.text, pron, { volume, rate }))
+    playFirst(audio, found, rate, () => speakWord(sound.text, pron, { volume, rate }, sound.notation))
   }
 
   const { language } = sound

@@ -22,9 +22,15 @@ export const defaultHotkeyConfig = Object.fromEntries(hotkeyActions.map(({ id, d
 
 /** The defaults for the actions that a saved config does not have yet. A key that the user gave to another action stays there. */
 export function defaultsBeside(saved: Partial<HotkeyConfig>): HotkeyConfig {
-  const used = Object.values(saved)
+  // A corrupt saved config is not an object of strings; treat it as empty.
+  const entries =
+    saved && typeof saved === 'object' && !Array.isArray(saved)
+      ? Object.entries(saved).filter(([, hotkey]) => typeof hotkey === 'string')
+      : []
+  const used = entries.map(([, hotkey]) => hotkey)
+  const savedIds = new Set(entries.map(([id]) => id))
   return Object.fromEntries(
-    Object.entries(defaultHotkeyConfig).map(([id, hotkey]) => [id, !(id in saved) && used.includes(hotkey) ? '' : hotkey]),
+    Object.entries(defaultHotkeyConfig).map(([id, hotkey]) => [id, !savedIds.has(id) && used.includes(hotkey) ? '' : hotkey]),
   ) as HotkeyConfig
 }
 
@@ -67,8 +73,23 @@ export function withHotkey(text: string, hotkey: string): string {
   return hotkey && !isPhone() ? i18n.t('hotkeys.tooltip', { text, key: formatHotkey(hotkey) }) : text
 }
 
-/** Keys that browsers keep for tabs, reload and the address bar, or that would be missed if a page took them. */
-const BROWSER_KEYS = ['w', 't', 'n', 'q', 'r', 'l']
+/**
+ * Keys that browsers keep for tabs, reload and the address bar, or that would be
+ * missed if a page took them. With Ctrl or Meta: Ctrl+Tab / Ctrl+Shift+Tab and
+ * Ctrl+PageUp/PageDown switch tabs, Ctrl+1…9 jumps to a tab — the page never
+ * sees these, so binding them only looks like it worked.
+ */
+const BROWSER_KEYS = ['w', 't', 'n', 'q', 'r', 'l', 'tab', 'pageup', 'pagedown']
+
+/** Whether a hotkey (`ctrl+tab`) is one the browser or the system keeps, so a page can never receive it. */
+export function isBrowserReservedHotkey(hotkey: string): boolean {
+  const keys = new Set(hotkey.toLowerCase().split('+'))
+  const key = [...keys].find((item) => !['ctrl', 'alt', 'shift', 'meta'].includes(item)) ?? ''
+  if (key === 'f5') return true
+  if (keys.has('alt') && ['tab', 'f4'].includes(key)) return true
+  if (keys.has('meta') && ['tab', 'd', 'e'].includes(key)) return true
+  return (keys.has('ctrl') || keys.has('meta')) && (BROWSER_KEYS.includes(key) || /^[0-9]$/.test(key))
+}
 
 const DIALOG = '[role="dialog"], [role="menu"], [role="listbox"]'
 
@@ -174,8 +195,8 @@ export function readHotkey(event: KeyboardEvent): { hotkey: string } | { error: 
     return { error: i18n.t('hotkeys.error.needsModifier', { ctrl, alt, meta }) }
   }
 
-  if (key === 'f5' || ((event.ctrlKey || event.metaKey) && BROWSER_KEYS.includes(key))) return { error: i18n.t('hotkeys.error.browser') }
-
   const modifiers = [event.ctrlKey && 'ctrl', event.altKey && 'alt', event.shiftKey && 'shift', event.metaKey && 'meta'].filter(Boolean)
-  return { hotkey: [...modifiers, key].join('+') }
+  const hotkey = [...modifiers, key].join('+')
+  if (isBrowserReservedHotkey(hotkey)) return { error: i18n.t('hotkeys.error.browser') }
+  return { hotkey }
 }
